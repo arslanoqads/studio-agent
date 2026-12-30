@@ -1,6 +1,6 @@
 ---
 name: studio-agent
-description: Studio Agent — generic, character-customizable short-video workflow. User supplies character prompts or photos plus a short screenplay/story; the agent improves the story (funny, irony, second turn), cold-scores Clarity/Comedy/Watchability, builds only if every metric is ≥7, runs two Gemini feedback rounds on the built cut, and releases only if every metric is >6 — otherwise it fail-logs the story so it is never reprocessed. Use whenever a user asks to run a story through the Studio Agent or this gated improve-score-build loop.
+description: Studio Agent — generic, character-customizable short-video production workflow. User supplies characters, references, and a story; the agent improves and scores the story, produces a portable scene/render manifest, delegates asset generation and rendering to a capable provider, audits the actual video, and releases only after the hard gates pass.
 ---
 
 # Studio Agent
@@ -17,9 +17,28 @@ it, get feedback again, score the three metrics. If all metrics are
 what score, so it is not processed again in future.
 
 Repo layout: `studio_agent.py` CLI, `prompts/`, `templates/`,
-`registry/`, this skill in `skill/`. Any renderer that can composite
-full-span plates, captions, UI cards, and voices can be the build
-pipeline.
+`registry/`, this skill in `skill/`. The renderer may be Muse, a local tool,
+a browser agent, or another provider, but it must execute the render manifest
+and return an actual video plus an asset/audio inventory. A storyboard,
+contact sheet, still with overlays, or silent MP4 is not a finished video.
+
+## Definition of done
+
+Do not claim the video is rendered until all of these are true:
+
+- The output is a playable MP4/WebM with the requested dimensions and duration.
+- It has a real audio stream containing synchronized dialogue, SFX/room tone,
+  and music where specified; a silent or placeholder tone track fails.
+- The cut contains shot changes and/or intentional animation at the manifest
+  timings. One still plate with captions is an asset preview, not an animatic.
+- Every spoken line has a cast voice, matching caption, and matching speaker.
+- The actual file was watched/listened to end-to-end and sent through the cold
+  finished-cut audit.
+- Final review scores and the gate result are logged before delivery.
+
+If the current environment cannot satisfy these checks, stop at the render
+manifest and report the missing provider capability. Never present a mockup as
+the deliverable.
 
 ## Gates (hard rules, no silent pass)
 

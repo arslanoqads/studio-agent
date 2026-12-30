@@ -20,6 +20,8 @@ import sys
 from datetime import date
 from pathlib import Path
 
+from studio_pipeline import new_project, validate_render_manifest, validate_scene_plan
+
 METRICS = ("clarity", "comedy", "watchability")
 STAGES = ("script", "animatic", "final")
 
@@ -157,6 +159,27 @@ def cmd_list_fails(args) -> int:
     return 0
 
 
+def cmd_new_project(args) -> int:
+    story = read_text(args)
+    if not story.strip():
+        raise SystemExit("new-project requires --text or --text-file")
+    project = new_project(Path(args.projects_dir).expanduser(), args.title, story, args.language)
+    print(json.dumps({"status": "PROJECT_CREATED", "project": str(project)}, indent=2))
+    return 0
+
+
+def cmd_validate_scenes(args) -> int:
+    errors = validate_scene_plan(Path(args.path).expanduser())
+    print(json.dumps({"status": "PASS" if not errors else "FAIL", "errors": errors}, indent=2))
+    return 0 if not errors else 1
+
+
+def cmd_validate_render(args) -> int:
+    errors = validate_render_manifest(Path(args.path).expanduser())
+    print(json.dumps({"status": "PASS" if not errors else "FAIL", "errors": errors}, indent=2))
+    return 0 if not errors else 1
+
+
 def add_score_args(p):
     for m in METRICS:
         p.add_argument(f"--{m}", type=float, required=True)
@@ -202,6 +225,21 @@ def main(argv=None) -> int:
     p = sub.add_parser("list-fails", help="print the fail registry")
     add_registry_arg(p)
     p.set_defaults(func=cmd_list_fails)
+
+    p = sub.add_parser("new-project", help="create an episode workspace from a story")
+    p.add_argument("--title", required=True)
+    p.add_argument("--language", default="en")
+    p.add_argument("--projects-dir", default="projects")
+    add_text_args(p)
+    p.set_defaults(func=cmd_new_project)
+
+    p = sub.add_parser("validate-scenes", help="validate a scene plan before rendering")
+    p.add_argument("path")
+    p.set_defaults(func=cmd_validate_scenes)
+
+    p = sub.add_parser("validate-render", help="validate the portable render manifest")
+    p.add_argument("path")
+    p.set_defaults(func=cmd_validate_render)
 
     args = parser.parse_args(argv)
     return args.func(args)

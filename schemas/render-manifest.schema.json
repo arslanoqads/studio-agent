@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["schema_version", "canvas", "delivery", "assets", "timeline", "audio_mix", "intro", "outro"],
+  "properties": {
+    "schema_version": {"type": "integer"},
+    "canvas": {"type": "object", "required": ["width", "height", "fps", "aspect_ratio"]},
+    "delivery": {"type": "object"},
+    "assets": {"type": "array"},
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "start_seconds", "end_seconds", "layers", "transition"],
+        "properties": {
+          "id": {"type": "string"},
+          "start_seconds": {"type": "number", "minimum": 0},
+          "end_seconds": {"type": "number"},
+          "layers": {"type": "array"},
+          "transition": {"type": "string"}
+        }
+      }
+    },
+    "audio_mix": {"type": "object"},
+    "intro": {"type": "object"},
+    "outro": {"type": "object"}
+  }
+}

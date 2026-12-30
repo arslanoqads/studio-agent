@@ -1,6 +1,6 @@
 # Studio Agent
 
-A character-customizable short-form video workflow with a hard quality gate.
+ A character-customizable short-form video workflow with a hard quality gate.
 Give it character prompts or photos plus a short story/screenplay. It improves
 the story (funny, irony, second turn), cold-scores it, and only builds what
 clears the bar.
@@ -80,6 +80,9 @@ python3 studio_agent.py gate --stage script --clarity 7 --comedy 7 --watchabilit
 python3 studio_agent.py log-score --title "My Story" --stage final --clarity 7 --comedy 6.5 --watchability 7
 python3 studio_agent.py log-fail --title "My Story" --clarity 7 --comedy 5 --watchability 6
 python3 studio_agent.py list-fails
+python3 studio_agent.py new-project --title "My Story" --text-file story.txt
+python3 studio_agent.py validate-scenes projects/my-story/scenes/scene-plan.json
+python3 studio_agent.py validate-render projects/my-story/scenes/render-manifest.json
 ```
 
 ## Sub-projects
@@ -96,9 +99,17 @@ its own README, agent skill, and templates:
   anchored fixed crop, silence-cut pacing, face-safe overlays,
   voice-up-front three-act music.
 
+`new-project` creates the episode workspace used by the end-to-end workflow.
+See [`docs/WORKFLOW.md`](docs/WORKFLOW.md) and
+[`docs/PROVIDER_CONTRACT.md`](docs/PROVIDER_CONTRACT.md) for the provider
+handoff and definition of a real rendered deliverable.
+
 ## Layout
 
 - `studio_agent.py` — gate/registry CLI (stdlib only)
+- `studio_pipeline.py` — project scaffolding and scene-plan validation
+- `schemas/` — machine-readable production contracts
+- `docs/WORKFLOW.md` — end-to-end provider workflow
 - `prompts/` — cold-audit and improvement prompts (script, animatic, finished)
 - `templates/` — character bible + story intake templates
 - `registry/` — fail log + score log (start empty, yours fills in)
