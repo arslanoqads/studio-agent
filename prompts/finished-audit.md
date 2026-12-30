@@ -24,6 +24,6 @@ Be blunt, no encouragement padding.
 
 Round 1 → incorporate ranked fixes → rebuild (fresh filename).
 Round 2 → final scores. **All three > 6.0 → release** (deliver
-video + scores; publishing still needs Bolta/Arslan approval).
+video + scores; publishing still needs user approval).
 **Any ≤ 6.0 → fail-log at `final`** with scores + reason; do not
 release, do not reprocess, do not run a third round to chase it.
