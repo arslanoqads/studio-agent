@@ -18,10 +18,13 @@ metrics: **Clarity, Comedy, Watchability**.
 3. **Improve + score loop** (max 3 rewrite passes) — build only when the
    script cold audit predicts **≥7.0 on all three**, then an animatic
    (rough timed cut) audit **≥7.0 on all three** before polish.
-4. **Build** — full-span/full-bleed plates, hook in frame 1, motion or a UI
-   beat at least every 2.5s, end on the punchline. Static scenes via an
-   image model; one master image with multiple beat areas, pan/crop per
-   shot, characters preserved via reference sheets.
+4. **Build** — full-span/full-bleed plates, hook legible inside 1–2s,
+   micro-beats/reaction cuts at least every 2.5s, end on the punchline.
+   Static scenes via an image model; one master image with multiple beat
+   areas, pan/crop per shot, characters preserved via reference sheets.
+   Voices are cast (distinct natural voices, directed performance,
+   auditioned first) — never pitch-shifted. Intro/outro brand moments
+   must not clip/delay the hook or end in dead air.
 5. **Feedback loop** — finished cut gets a cold audit, feedback is
    incorporated, rebuilt, audited again (fresh zero-context each round).
 6. **Release rule** — final scores **all >6** to release. Any metric ≤6:
@@ -35,6 +38,39 @@ metrics: **Clarity, Comedy, Watchability**.
 - No narrator crutch — show the gag. Causal chain on screen. Stakes and
   claim in the first 2 seconds. One UI card at a time.
 - Pacing must be digestible: pauses so viewers can process, not just fast.
+  Digestible is not dead: empty stretches and slow zooms still kill it.
+
+### Field test, 2026-12-30 ("Everyone Sent Their AI", test override)
+
+A below-gate script (6.4 / 6.8 / 7.1) was built anyway to measure lift.
+It did not lift: v1 finished 6.1 / 3.8 / 4.4 (UI clutter, flat TTS,
+static crowd, too quick to process). Slowing down + adding intro/outro
+lifted v2 to 7.6 / 5.4 / 5.2, but pitch-shifted robot voices read as
+"chipmunk" and flattened the punchline (voice audit 6 / 3 / 4). v3
+recast natural voices and retimed the cut to fit them: 6 / 4 / 3.5 —
+chipmunk gone, but generic under-directed TTS and slow pans on stills
+still capped it. Rules that came out of it:
+
+- **The gate works.** Execution subtracts; it does not rescue a
+  below-bar script. Overrides are for measuring, not releasing.
+- **Still plates cap comedy** (~4–5.4 across three cuts here, whatever
+  the script/voices). Animated plates and character motion are the
+  lever; a stills-only build has a known ceiling — say so up front.
+- **Voices: cast, direct, audition.** Never pitch-shift or formant-
+  process a voice to make it distinct — that is the chipmunk failure.
+  A robot character: slightly above neutral, warm and rounded, measured
+  pace, micro-pause before the tag line, earnest polite sincerity with
+  deadpan/dry confidence, same voice every line, its own POV/payoff.
+  Natural-but-generic TTS is not enough either. Retime the cut to fit
+  natural line lengths; never squeeze voices to fit timing. Sync
+  voice, caption, and speaker label exactly.
+- **Hook/intro/outro:** brand moments are fine, but the gag must land
+  inside 1–2s, logos never clip, and the outro should sting/loop back
+  into the gag — never dead air or trailing black.
+- **Editing:** micro-beats and reaction cuts over slow pans/zooms;
+  one clean UI card at a time; labels legible.
+- **Audit variance** between cold audits runs ~±0.5–1.0. Judge the
+  trend across rounds, not a single generous score.
 
 ## CLI
 

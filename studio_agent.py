@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Studio Agent helper CLI (stdlib only).
 
-Gates (Arslan, 2026-12-30):
+Gates (2026-12-30):
   script / animatic : Clarity, Comedy, Watchability each >= 7.0 to proceed
   final             : each > 6.0 to release
 Failed stories are logged in registry/fail-log.json and must not be
