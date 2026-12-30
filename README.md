@@ -82,6 +82,20 @@ python3 studio_agent.py log-fail --title "My Story" --clarity 7 --comedy 5 --wat
 python3 studio_agent.py list-fails
 ```
 
+## Sub-projects
+
+The studio also holds the two sibling production workflows, each with
+its own README, agent skill, and templates:
+
+- [`projects/long-video-explainer/`](projects/long-video-explainer/) —
+  audio-first long-form explainer: presenter bubble, digestible pauses,
+  step-by-step reveals synced to speech. The opposite lane from reels;
+  comprehension governs every cut.
+- [`projects/talking-head-reel/`](projects/talking-head-reel/) —
+  raw talking-head video to finished vertical reel: cover-first frame,
+  anchored fixed crop, silence-cut pacing, face-safe overlays,
+  voice-up-front three-act music.
+
 ## Layout
 
 - `studio_agent.py` — gate/registry CLI (stdlib only)
@@ -89,6 +103,7 @@ python3 studio_agent.py list-fails
 - `templates/` — character bible + story intake templates
 - `registry/` — fail log + score log (start empty, yours fills in)
 - `skill/SKILL.md` — agent skill definition for AI assistants
+- `projects/` — sub-project workflows (long-video explainer, talking-head reel)
 
 ## License
 
