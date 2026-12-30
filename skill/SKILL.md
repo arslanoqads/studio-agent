@@ -1,11 +1,11 @@
 ---
 name: studio-agent
-description: Studio Agent — generic, character-customizable short-video workflow. User supplies character prompts or photos plus a short screenplay/story; the agent improves the story (funny, irony, second turn), cold-scores Clarity/Comedy/Watchability, builds only if every metric is ≥7, runs two Gemini feedback rounds on the built cut, and releases only if every metric is >6 — otherwise it fail-logs the story so it is never reprocessed. Use whenever Arslan or Bolta asks to run a story through the Studio Agent or this gated improve-score-build loop.
+description: Studio Agent — generic, character-customizable short-video workflow. User supplies character prompts or photos plus a short screenplay/story; the agent improves the story (funny, irony, second turn), cold-scores Clarity/Comedy/Watchability, builds only if every metric is ≥7, runs two Gemini feedback rounds on the built cut, and releases only if every metric is >6 — otherwise it fail-logs the story so it is never reprocessed. Use whenever a user asks to run a story through the Studio Agent or this gated improve-score-build loop.
 ---
 
 # Studio Agent
 
-Arslan's spec (2026-12-30): a generic workflow, customizable per
+A generic workflow (spec dated 2026-12-30), customizable per, customizable per
 characters. The user gives character prompts **or** photos and a short
 screenplay or story. The workflow improves it — make it funny, add irony
 or whatever — and scores it on three metrics: **Clarity, Comedy,
@@ -16,11 +16,10 @@ it, get feedback again, score the three metrics. If all metrics are
 **above 6**, release it. Else call it a fail and log which story and
 what score, so it is not processed again in future.
 
-Workflow home: `~/workspace/movie-upstream/studio-agent/` (README,
-templates, prompts, registry, `studio_agent.py` CLI). Build pipeline:
-`~/workspace/movie-upstream/run_pipeline.py` + `writers_room.py` +
-`brand/intro_outro.py` — read `~/workspace/movie-upstream/README.md`
-and `REPORT.md` for pipeline detail; do not duplicate them here.
+Repo layout: `studio_agent.py` CLI, `prompts/`, `templates/`,
+`registry/`, this skill in `skill/`. Any renderer that can composite
+full-span plates, captions, UI cards, and voices can be the build
+pipeline.
 
 ## Gates (hard rules, no silent pass)
 
@@ -30,20 +29,19 @@ and `REPORT.md` for pipeline detail; do not duplicate them here.
 | Animatic audit (rough timed cut, before polish) | **each ≥ 7.0** | Fix listed problems, re-audit once. Still <7 → fail-log at `animatic`, stop. |
 | Final, after 2 Gemini feedback rounds | **each > 6.0** | Fail-log at `final` with scores; do not release, do not reprocess. |
 
-Only override: an explicit Arslan/Bolta test-build order for a named
+Only override: an explicit user test-build order for a named
 story. Note the override in the score log; it does not waive the
 fail registry for other stories.
 
 "Release" = deliver the finished video + final scores to the
-requester. **Publishing still needs Bolta/Arslan approval** per
-standing rules; Studio Agent never posts on its own.
+requester. **Publishing still needs the user's approval**;
+Studio Agent never posts on its own.
 
 ## Step 0 — Fail-registry check FIRST
 
 Before any creative work:
 
 ```bash
-cd ~/workspace/movie-upstream/studio-agent
 python3 studio_agent.py check --title "<Story Title>" --text-file <story.txt>
 ```
 
@@ -66,7 +64,7 @@ character bible** per character (`templates/character.json`):
 - reference: prompt text and/or photo paths.
 
 From **photos**: describe what is actually visible, lock those traits,
-and generate a reference sheet via Gemini (front / three-quarter /
+and generate a reference sheet via an image model (front / three-quarter /
 expression row, same wardrobe) from the photo. From **prompts**:
 expand into the same bible fields, then generate the reference sheet.
 QA the sheet against the bible/photo; regenerate drift before any
@@ -74,16 +72,14 @@ scene work. Every later plate prompt attaches the reference sheet and
 says "preserve these characters exactly."
 
 Per-instance layout (one folder per user/series):
-`~/workspace/movie-upstream/instances/<name>/` with `characters/`,
-`episodes/`, `queue/`, `brand/`, `instance.json`.
-Each user/series gets a new
-instance folder; characters and brand never bleed across instances.
+`instances/<name>/` with `characters/`, `episodes/`, `queue/`,
+`brand/`, `instance.json`. Characters and brand never bleed across
+instances.
 
 ## Step 2 — Intake: story → bible.json
 
-Convert the screenplay/story into the pipeline story bible
-(schema: `~/workspace/movie-upstream/schemas/story-bible.schema.json`;
-example: `examples/ep06-apology-tax.bible.json`). Beats carry
+Convert the screenplay/story into a story bible (beats with
+function, dialogue, action, state). Beats carry
 `function` (hook/setup/escalation/reveal/gag/payoff/button), dialogue,
 action, state. Target 15–35s unless the requester says otherwise.
 Keep the user's premise and characters; wording may change in the
@@ -92,8 +88,8 @@ improve staging/timing only and say so).
 
 ## Step 3 — Improvement loop + script gate (≥7 each)
 
-Score the script cold (prompt: `prompts/script-audit.md` — Gemini or
-GPT, zero context, half-attention scroller, beat-by-beat confusion,
+Score the script cold (prompt: `prompts/script-audit.md` — a cold
+LLM audit, zero context, half-attention scroller, beat-by-beat confusion,
 three scores). Log scores:
 
 ```bash
@@ -133,39 +129,42 @@ failure → fail-log at `animatic`, stop.
 
 Existing pipeline, standing rules:
 
-- Static scenes via **Gemini**; where it fits, one massive master
+- Static scenes via an **image model**; where it fits, one massive master
   image with multiple beat areas, then pan across areas or crop-cut
   regions per shot. Preserve characters via reference sheets + QA;
   regenerate drift.
 - **Full-span/full-bleed plates** in the 9:16 frame (1080×1920).
   Never a middle band with blurred fill.
-- **Motion or a cut at least every 2.5s** — punch-ins, pans,
-  micro-reactions, UI gags synced to dialogue. No static holds.
-- **Hook-first**: frame 1 is the gag, dialogue starts immediately;
-  brand folded into the first beat (corner mark / brief title pill),
-  no bumper card before the hook, no dead-air outro — end on the
-  punchline with at most a sub-second brand sting on the same plate.
-  `brand/intro_outro.py` is available when a series explicitly wants
-  the wrapper.
+- **Micro-beats/reaction cuts at least every 2.5s.** Slow pans/zooms
+  on stills are not motion. **Stills-only builds cap Comedy ~4–5.4**
+  (field test below): animated plates/character motion is required
+  to break that ceiling — warn the user before a stills build.
+- **Hook-first, intro/outro without dead air**: brand moments are
+  fine, but the gag must be legible inside 1–2s, logos never
+  clipped, brand folded into the first beat. Outro = sting/loop
+  back into the gag; never dead air or trailing black. Digestible
+  pacing (pauses to process) yes; empty stretches no.
 - Captions lower-third, speaker chip integrated, never covering
-  faces, never overflowing. Text/counters are builder overlays, not
-  baked into generated images.
+  faces, never overflowing. Voice ↔ caption ↔ speaker label match
+  exactly. One clean UI card at a time. Text/counters are builder
+  overlays, not baked into generated images.
 - Voices up front; music bed subordinate and ducking under voice
-  (only music ducks). SFX from artlist.io/sfx when needed
-  (credentials via Secure Vault, never in chat); synth SFX otherwise.
-  Final ≈ −16 LUFS.
-- Render finished video in chat, fresh filename every re-render.
+  (only music ducks). Final ≈ −16 LUFS.
+- **Voice casting (locked 2026-12-30, chipmunk-voice failure): NO
+  pitch-shifting or formant processing on any voice, ever.** Distinct
+  voices come from casting different natural voices; engine rate
+  settings are fine, post pitch-shift is not. Robot character:
+  slightly above neutral, warm/rounded, measured pace, micro-pause
+  before the tag, earnest polite sincerity, deadpan/dry confidence,
+  same voice every line, its own POV/payoff. Audition a directed
+  performance per character before building — natural-but-generic
+  TTS also fails. Retime the cut to natural line lengths; never
+  squeeze voices to fit timing.
+- Fresh filename every re-render.
 
-```bash
-cd ~/workspace/movie-upstream
-python3 run_pipeline.py <bible.json> --asset-map <map.json> \
-  --outdir <episode-dir> --output <episode-dir>/<slug>-v1.mp4 \
-  --render --finish
-```
+## Step 6 — Feedback round 1 → incorporate → rebuild
 
-## Step 6 — Gemini feedback round 1 → incorporate → rebuild
-
-Upload the built cut to Gemini (signed-in browser; nothing published
+Send the built cut to the cold-audit model (nothing published
 or shared) with the finished-cut cold prompt
 (`prompts/finished-audit.md`). Incorporate the ranked fixes that
 serve clarity/comedy/watchability — specific fixes to this short,
@@ -174,7 +173,7 @@ version (fresh filename). Log round-1 scores with `--stage final`
 only for the *last* round; intermediate rounds still go in the score
 log (stage `final`, note version in the title suffix if needed).
 
-## Step 7 — Gemini feedback round 2 → final scores → release or fail
+## Step 7 — Feedback round 2 → final scores → release or fail
 
 Upload the rebuilt cut, same cold prompt, fresh chat (zero context —
 never let round 2 see round 1). Score the three metrics, log them,
@@ -186,7 +185,7 @@ python3 studio_agent.py gate --stage final --clarity X --comedy Y --watchability
 
 - **All > 6 → RELEASE**: deliver finished video + scores + one-line
   summary of what changed across rounds to the requester. Publishing
-  still needs Bolta/Arslan approval.
+  still needs the user's approval.
 - **Any ≤ 6 → FAIL**: `log-fail --stage final` with scores + reason.
   Report honestly; the story is dead in this workflow and will be
   refused on resubmission (Step 0). Do not quietly run a third
@@ -199,14 +198,24 @@ python3 studio_agent.py gate --stage final --clarity X --comedy Y --watchability
 - `registry/score-log.json` — every stage's scores, predicted vs
   actual, so the ≥7 gate calibrates instead of flattering.
 - Never edit the registry by hand to resurrect a story; only
-  Arslan/Bolta can order a named exception, and it gets noted.
+  the user can order a named exception, and it gets noted.
 
-## Reference run: Banana Bread (Story 192)
+## Reference runs
 
-Built before this gate existed, as an explicit test: v2 scored
-Clarity 5 / Comedy 2 / Watchability 3, v3 5 / 5.5 / 4.5, v5 7 / 5 /
-3.5. Under Studio Agent rules it would never have been built: the
-script gate would have looped the narrator-heavy draft, and the
-animatic gate would have caught the 8s static opening and dead tag
-before polish. It proceeded only as Arslan's named test override —
-exactly the exception path above.
+**Banana Bread** (built before this gate existed, explicit test):
+v2 5 / 2 / 3 → v3 5 / 5.5 / 4.5 → v5 7 / 5 / 3.5. Under these rules
+it would never have been built; it proceeded only as a named test
+override — exactly the exception path above.
+
+**"Everyone Sent Their AI"** (2026-12-30 test override): below-gate
+script 6.4 / 6.8 / 7.1 built to measure lift. v1 finished
+6.1 / 3.8 / 4.4 (UI clutter, flat TTS, static crowd, too quick to
+process). Slowed + intro/outro, v2 reached 7.6 / 5.4 / 5.2 but
+pitch-shifted robot voices read as chipmunk (voice audit 6 / 3 / 4).
+v3 recast natural voices, retimed to fit them: 6 / 4 / 3.5 —
+generic under-directed TTS, slow pans on stills, clipped logo,
+dead outro. Lessons: the gate works (execution subtracts, never
+rescues); still plates cap comedy; cast/direct/audition voices,
+never pitch-shift; hook inside 1–2s with brand folded in; outro
+stings/loops, never dead air; micro-beats over slow zooms; cold-
+audit variance ~±0.5–1.0, judge the trend not one score.
