@@ -1,0 +1,4 @@
+registry/*.json
+!registry/fail-log.json
+!registry/score-log.json
+__pycache__/
