@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "historyId": "8087e165-e777-47c2-ac31-e79451ecb547",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/gsap.min.js": {
+      "hash": "3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b",
+      "content": "/tmp/hyperframes-cache/history/8087e165-e777-47c2-ac31-e79451ecb547/blobs/3d/3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b"
+    },
+    "hyperframes.json": {
+      "hash": "ba0728ef36c2dd769d9d113d448e62d32e4df982bd7c627ba73f707c34a9b3b3",
+      "content": "/tmp/hyperframes-cache/history/8087e165-e777-47c2-ac31-e79451ecb547/blobs/ba/ba0728ef36c2dd769d9d113d448e62d32e4df982bd7c627ba73f707c34a9b3b3"
+    },
+    "index.html": {
+      "hash": "8f19044af291f68d66005711cc197a1cabbe32ca53c174bd53dd7d1663ee95f4",
+      "content": "/tmp/hyperframes-cache/history/8087e165-e777-47c2-ac31-e79451ecb547/blobs/8f/8f19044af291f68d66005711cc197a1cabbe32ca53c174bd53dd7d1663ee95f4"
+    },
+    "meta.json": {
+      "hash": "1b609eb74bde7211faa2a48321beb998faa83d1c723ca924f4e1487551851579",
+      "content": "/tmp/hyperframes-cache/history/8087e165-e777-47c2-ac31-e79451ecb547/blobs/1b/1b609eb74bde7211faa2a48321beb998faa83d1c723ca924f4e1487551851579"
+    },
+    "assets/mix.wav": {
+      "hash": "f3f130b79d343c57e90dedbfef94337cf929eff5404b4fe4ffaee0f0763fc5e2",
+      "content": "/tmp/hyperframes-cache/history/8087e165-e777-47c2-ac31-e79451ecb547/blobs/f3/f3f130b79d343c57e90dedbfef94337cf929eff5404b4fe4ffaee0f0763fc5e2"
+    },
+    "assets/s0l0.jpg": {
+      "hash": "813424e6d4386bb2f09ff370f53d826880ba4f75f71f85fb8624ab0c086bae44",
+      "content": "/tmp/hyperframes-cache/history/8087e165-e777-47c2-ac31-e79451ecb547/blobs/81/813424e6d4386bb2f09ff370f53d826880ba4f75f71f85fb8624ab0c086bae44"
+    },
+    "assets/s1l0.jpg": {
+      "hash": "13f873407dde081ef0ed13abb78b4ea31c1fa3b613d9f803b79f3936e474bbb2",
+      "content": "/tmp/hyperframes-cache/history/8087e165-e777-47c2-ac31-e79451ecb547/blobs/13/13f873407dde081ef0ed13abb78b4ea31c1fa3b613d9f803b79f3936e474bbb2"
+    },
+    "assets/s2l0.jpg": {
+      "hash": "04f5fdb5bb30f0121dd2ddceb034c111b7e51704745a781523727e6faa088e40",
+      "content": "/tmp/hyperframes-cache/history/8087e165-e777-47c2-ac31-e79451ecb547/blobs/04/04f5fdb5bb30f0121dd2ddceb034c111b7e51704745a781523727e6faa088e40"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "51150b31-a84b-4285-b88e-34d0929826bc"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "51150b31-a84b-4285-b88e-34d0929826bc",
+        "scope": "project",
+        "report": "/Users/qadro/Documents/Code/StudioAgent/builders/examples/regional-character-story/renders/.hf-master_builder/.hyperframes/artifacts/checks/51150b31-a84b-4285-b88e-34d0929826bc.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "faces": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1798905288158,
+        "contentHash": "ce04ef46887d0ca6e0dd55bbea7fc02aede2ad0794c512a3af12e8c259dcecdc",
+        "revision": null,
+        "inputFingerprint": "f445687c66e11562ada348e5e57552b242514cc5bb2dfa5dd0da5286893bfbf2",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "b883383f-2d0a-4325-b2a9-d6a56a585407",
+      "completedAt": 1798905297093,
+      "output": "/Users/qadro/Documents/Code/StudioAgent/builders/examples/regional-character-story/renders/.hf-master_builder/render-raw.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  }
+}

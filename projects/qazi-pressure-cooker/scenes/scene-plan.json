@@ -1,0 +1,7 @@
+{"schema_version":1,"scenes":[
+ {"id":"s1","duration_seconds":3,"visual":"Concert-style kitchen entrance","dialogue":["Tonight... the comeback begins."],"audio":{"voice":"qazi","sfx":["entrance_sting"]}},
+ {"id":"s2","duration_seconds":4,"visual":"Qazi surveys empty kitchen and pressure cooker","dialogue":["I can feel the energy."],"audio":{"voice":"qazi","sfx":["room_tone","cooker_hiss"]}},
+ {"id":"s3","duration_seconds":4,"visual":"Qazi sings heroically at cooker","dialogue":["Aaaaaah!"],"audio":{"voice":"qazi","sfx":["short_vocal_note"]}},
+ {"id":"s4","duration_seconds":4,"visual":"Pressure cooker whistles; Qazi turns slowly","dialogue":[],"audio":{"sfx":["pressure_whistle","silence_button"]}},
+ {"id":"s5","duration_seconds":5,"visual":"Qazi crowns cooker as duet partner","dialogue":["Finally. A duet partner who is on key... and under pressure."],"audio":{"voice":"qazi","sfx":["comic_button"]}}
+]}

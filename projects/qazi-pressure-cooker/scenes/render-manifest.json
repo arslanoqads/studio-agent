@@ -1,0 +1,25 @@
+{
+  "schema_version":1,
+  "project_title":"Kazito Keer and the Pressure Cooker",
+  "canvas":{"width":1080,"height":1920,"fps":30,"aspect_ratio":"9:16"},
+  "delivery":{"container":"mp4","video_codec":"h264","audio_codec":"aac","audio_lufs":-16,"filename":"qazi-pressure-cooker-v1.mp4"},
+  "assets":[
+    {"id":"plate1","type":"image","src":"assets/images/plate1.png"},
+    {"id":"plate2","type":"image","src":"assets/images/plate2.png"},
+    {"id":"plate3","type":"image","src":"assets/images/plate3.png"},
+    {"id":"plate4","type":"image","src":"assets/images/plate4.png"},
+    {"id":"plate5","type":"image","src":"assets/images/plate5.png"},
+    {"id":"plate6","type":"image","src":"assets/images/plate6.png"},
+    {"id":"voice","type":"audio","src":"assets/audio/voice.mp3"},
+    {"id":"music","type":"audio","src":"assets/audio/music.wav"}
+  ],
+  "audio_mix":{"voice_priority":true,"tracks":[{"src":"assets/audio/voice.mp3","start_seconds":0.2,"gain_db":-5},{"src":"assets/audio/music.wav","start_seconds":0,"gain_db":-28,"loop":true}]},
+  "intro":{"duration_seconds":0.6,"style":"hook_tag","text":"KAZITO KEER","must_not_delay_hook":true},"outro":{"style":"button","text":"UNDER PRESSURE","dead_air_allowed":false},"cover_first_frame":true,
+  "timeline":[
+    {"id":"s1","start_seconds":0,"end_seconds":3,"transition":"hard_cut","layers":[{"type":"image","src":"assets/images/plate1.png","zoom":1.08,"pan_x":10},{"type":"caption","speaker":"KAZITO","color":"#7a3b0d","text":"KAZITO KEER: TONIGHT... THE COMEBACK BEGINS."}]},
+    {"id":"s2","start_seconds":3,"end_seconds":7,"transition":"cut","layers":[{"type":"image","src":"assets/images/plate4.png","zoom":1.1,"pan_x":-10},{"type":"caption","speaker":"KAZITO","color":"#7a3b0d","text":"I CAN FEEL THE ENERGY."}]},
+    {"id":"s3","start_seconds":7,"end_seconds":11,"transition":"cut","layers":[{"type":"image","src":"assets/images/plate5.png","zoom":1.14,"pan_x":12},{"type":"caption","speaker":"KAZITO","color":"#7a3b0d","text":"AAAAAAH!"}]},
+    {"id":"s4","start_seconds":11,"end_seconds":15,"transition":"hard_cut","layers":[{"type":"image","src":"assets/images/plate3.png","zoom":1.08,"pan_x":-8},{"type":"caption","speaker":"KAZITO","color":"#7a3b0d","text":"..."}]},
+    {"id":"s5","start_seconds":15,"end_seconds":20,"transition":"button","layers":[{"type":"image","src":"assets/images/plate6.png","zoom":1.12,"pan_x":8},{"type":"caption","speaker":"KAZITO","color":"#7a3b0d","text":"A DUET PARTNER WHO IS ON KEY... AND UNDER PRESSURE.  [UNDER PRESSURE]"}]}
+  ]
+}

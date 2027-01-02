@@ -1,0 +1,12 @@
+{
+  "title": "Kazito Keer and the Pressure Cooker",
+  "fiction_notice": "Clearly fictional parody; not a claim about any real person's private life or actual events.",
+  "status": "ready_for_audit",
+  "beats": [
+    {"id":"b1","start":0,"end":3,"function":"hook","visual":"Kitchen door bursts open like a concert entrance; Kazito silhouette and dramatic light.","dialogue":"Kazito: Tonight... the comeback begins.","audio":"big entrance sting"},
+    {"id":"b2","start":3,"end":7,"function":"setup","visual":"He scans the kitchen as if facing a stadium; one pressure cooker sits on the counter.","dialogue":"Kazito: I can feel the energy.","audio":"room tone, tiny cooker hiss"},
+    {"id":"b3","start":7,"end":11,"function":"escalation","visual":"Kazito sings one heroic note toward the cooker.","dialogue":"Kazito: Aaaaaah!", "audio":"short sung note"},
+    {"id":"b4","start":11,"end":15,"function":"reversal","visual":"The pressure cooker whistles. Kazito slowly turns toward it.","dialogue":"", "audio":"pressure whistle, hard silence"},
+    {"id":"b5","start":15,"end":20,"function":"payoff","visual":"Kazito points at the cooker like a discovered superstar; cooker gets a spotlight.","dialogue":"Kazito: Finally. A duet partner who is on key... and under pressure.","audio":"small duet sting, button"}
+  ]
+}

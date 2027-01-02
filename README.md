@@ -110,6 +110,10 @@ handoff and definition of a real rendered deliverable.
 - `studio_pipeline.py` — project scaffolding and scene-plan validation
 - `schemas/` — machine-readable production contracts
 - `docs/WORKFLOW.md` — end-to-end provider workflow
+- `skill/DIRECTOR_BIBLE.md` — shot design, retention, and comedy timing rules
+- `templates/shot-spec.json` — shot-level director handoff template
+- `prompts/retention-audit.md` — cold viewer retention pass
+- `prompts/comedy-timing.md` — physical gag and edit timing pass
 - `prompts/` — cold-audit and improvement prompts (script, animatic, finished)
 - `templates/` — character bible + story intake templates
 - `registry/` — fail log + score log (start empty, yours fills in)

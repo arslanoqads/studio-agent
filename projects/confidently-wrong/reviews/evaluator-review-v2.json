@@ -1,0 +1,14 @@
+{
+  "reviewer":"independent_self_fallback_evaluator",
+  "mode":"cold_half_attention_scroll",
+  "verdict":"REWORK_REQUIRED",
+  "findings":[
+    {"timestamp":"0:00","severity":"critical","finding":"No actual branded intro; the first frame opens on a quiz scene."},
+    {"timestamp":"0:03-0:12","severity":"high","finding":"The badge does not cause the action. The audience cannot infer the rule that confidence is separate from truth."},
+    {"timestamp":"0:12-0:15","severity":"high","finding":"The trophy appears without a sufficiently motivated setup; the build is an explanation, not a comic turn."},
+    {"timestamp":"0:15-0:21","severity":"critical","finding":"No actual branded outro; the last scene is not a clean end card and does not invite replay."},
+    {"timestamp":"all","severity":"critical","finding":"The narration asset was not verified as audible speech in the rendered file."}
+  ],
+  "required_fixes":["prepend 1.8s ZODAI intro card","make score-vs-truth rule explicit in dialogue and visuals","motivate trophy as a physical consequence","append 2.5s MOST CONFIDENT ZODAI outro card","verify voice stream with ffprobe and listening audit"],
+  "rewrite":"ZodAI answers Sydney, gets corrected to Canberra, and proudly explains that its confidence meter never measures truth. The friends test the meter, it awards ZodAI a trophy, and the correct answer is left outside the ceremony. The branded intro and outro frame the joke."
+}

@@ -1,0 +1,8 @@
+{
+  "KAZITO": {
+    "voice_gender": "male",
+    "visual_gender": "male",
+    "visual_id": "kazito-keer-fictional-parody",
+    "voice": "self_fallback_audio"
+  }
+}

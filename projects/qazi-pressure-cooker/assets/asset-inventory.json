@@ -1,0 +1,34 @@
+[
+  {
+    "src": "assets/images/plate1.png",
+    "id": "plate1"
+  },
+  {
+    "src": "assets/images/plate2.png",
+    "id": "plate2"
+  },
+  {
+    "src": "assets/images/plate3.png",
+    "id": "plate3"
+  },
+  {
+    "src": "assets/images/plate4.png",
+    "id": "plate4"
+  },
+  {
+    "src": "assets/images/plate5.png",
+    "id": "plate5"
+  },
+  {
+    "src": "assets/images/plate6.png",
+    "id": "plate6"
+  },
+  {
+    "src": "assets/audio/voice.mp3",
+    "id": "voice"
+  },
+  {
+    "src": "assets/audio/music.wav",
+    "id": "music"
+  }
+]

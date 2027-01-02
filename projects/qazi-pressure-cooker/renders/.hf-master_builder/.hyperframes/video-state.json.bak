@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "historyId": "abc427b4-dc3a-48ce-8554-485f295b8fef",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/gsap.min.js": {
+      "hash": "3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b",
+      "content": "/tmp/hyperframes-cache/history/abc427b4-dc3a-48ce-8554-485f295b8fef/blobs/3d/3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b"
+    },
+    "hyperframes.json": {
+      "hash": "ba0728ef36c2dd769d9d113d448e62d32e4df982bd7c627ba73f707c34a9b3b3",
+      "content": "/tmp/hyperframes-cache/history/abc427b4-dc3a-48ce-8554-485f295b8fef/blobs/ba/ba0728ef36c2dd769d9d113d448e62d32e4df982bd7c627ba73f707c34a9b3b3"
+    },
+    "index.html": {
+      "hash": "f1cd563dd3c65e7e34c078a35545217a4b1fd18fc071c6918f4b5d0137808566",
+      "content": "/tmp/hyperframes-cache/history/abc427b4-dc3a-48ce-8554-485f295b8fef/blobs/f1/f1cd563dd3c65e7e34c078a35545217a4b1fd18fc071c6918f4b5d0137808566"
+    },
+    "meta.json": {
+      "hash": "586c11fd823000cb84982165a9934176d977b3500072acb73892c63d6d9865cf",
+      "content": "/tmp/hyperframes-cache/history/abc427b4-dc3a-48ce-8554-485f295b8fef/blobs/58/586c11fd823000cb84982165a9934176d977b3500072acb73892c63d6d9865cf"
+    },
+    "assets/mix.wav": {
+      "hash": "2fee49de62896dd3d5e27bf7cb034877f027082d362b9135cfa01c35543e79a2",
+      "content": "/tmp/hyperframes-cache/history/abc427b4-dc3a-48ce-8554-485f295b8fef/blobs/2f/2fee49de62896dd3d5e27bf7cb034877f027082d362b9135cfa01c35543e79a2"
+    },
+    "assets/s0l0.png": {
+      "hash": "7d976594d238e34680f196e07f57aaee4326935a3b13a074fae8ae4e608d271c",
+      "content": "/tmp/hyperframes-cache/history/abc427b4-dc3a-48ce-8554-485f295b8fef/blobs/7d/7d976594d238e34680f196e07f57aaee4326935a3b13a074fae8ae4e608d271c"
+    },
+    "assets/s1l0.png": {
+      "hash": "662426e3a6061fcadc74467eae8c3a7b54eb6eda1bda7c9d18025ee78d786a3e",
+      "content": "/tmp/hyperframes-cache/history/abc427b4-dc3a-48ce-8554-485f295b8fef/blobs/66/662426e3a6061fcadc74467eae8c3a7b54eb6eda1bda7c9d18025ee78d786a3e"
+    },
+    "assets/s2l0.png": {
+      "hash": "7f52d011d08f79cfe95d0cc6ff514d9b6db91490380709e0cfd9e704fe115567",
+      "content": "/tmp/hyperframes-cache/history/abc427b4-dc3a-48ce-8554-485f295b8fef/blobs/7f/7f52d011d08f79cfe95d0cc6ff514d9b6db91490380709e0cfd9e704fe115567"
+    },
+    "assets/s3l0.png": {
+      "hash": "3435dba4f6e598d60da087ed6e0a19720a166d5d733b85a15f6944bd6fcfaf94",
+      "content": "/tmp/hyperframes-cache/history/abc427b4-dc3a-48ce-8554-485f295b8fef/blobs/34/3435dba4f6e598d60da087ed6e0a19720a166d5d733b85a15f6944bd6fcfaf94"
+    },
+    "assets/s4l0.png": {
+      "hash": "31ca2965b8339da31140501ddeb4682bf5313a4938ffff7a08dd01fcbd88d991",
+      "content": "/tmp/hyperframes-cache/history/abc427b4-dc3a-48ce-8554-485f295b8fef/blobs/31/31ca2965b8339da31140501ddeb4682bf5313a4938ffff7a08dd01fcbd88d991"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "55e5096d-2f73-404a-a114-5a16b50ea62e"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "55e5096d-2f73-404a-a114-5a16b50ea62e",
+        "scope": "project",
+        "report": "/Users/qadro/Documents/Code/StudioAgent/projects/qazi-pressure-cooker/renders/.hf-master_builder/.hyperframes/artifacts/checks/55e5096d-2f73-404a-a114-5a16b50ea62e.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "faces": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1798907717310,
+        "contentHash": "631905642740cc6036dc1919a1849846bae054ba95eaeedbd7e4740eb2f5bd1e",
+        "revision": null,
+        "inputFingerprint": "8b81e61d8d902db61f9fd143b62ff6b3d6811113178240d1c5e479e3f0a7fed8",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "ff017a28-e3c6-45b3-bbf2-290441392b8e",
+      "completedAt": 1798907732225,
+      "output": "/Users/qadro/Documents/Code/StudioAgent/projects/qazi-pressure-cooker/renders/.hf-master_builder/render-raw.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  }
+}

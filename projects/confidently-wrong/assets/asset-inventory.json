@@ -1,0 +1,30 @@
+[
+  {
+    "src": "assets/images/intro.png",
+    "id": "intro"
+  },
+  {
+    "src": "assets/images/plate1.png",
+    "id": "plate1"
+  },
+  {
+    "src": "assets/images/plate2.png",
+    "id": "plate2"
+  },
+  {
+    "src": "assets/images/plate3.png",
+    "id": "plate3"
+  },
+  {
+    "src": "assets/images/outro.png",
+    "id": "outro"
+  },
+  {
+    "src": "assets/audio/story-narration.wav",
+    "id": "voice"
+  },
+  {
+    "src": "assets/audio/music.wav",
+    "id": "music"
+  }
+]

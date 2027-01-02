@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=1080, height=1920"><script src="assets/gsap.min.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow:hidden;background:#10201c;font-family:'Inter',system-ui,sans-serif}
+#root{position:relative;overflow:hidden;background:#f7ead2}
+.shot{position:absolute;inset:0;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover;display:block;will-change:transform}
+.cap{position:absolute;left:4%;right:4%;bottom:6%;background:rgba(255,246,230,.97);color:#2e2118;
+ border-radius:28px;padding:22px 30px;font-weight:800;line-height:1.18;text-align:center;
+ box-shadow:0 10px 30px rgba(60,35,10,.35);z-index:26}
+.chip{display:inline-block;min-height:44px;line-height:1.5;vertical-align:middle;font-weight:900;letter-spacing:.1em;color:#fff;
+ border-radius:999px;padding:5px 14px;margin-right:12px}
+.titlecard{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;
+ justify-content:center;background:linear-gradient(160deg,#0a2e2a,#123f36 60%,#1d5a4a);color:#f7ead2;
+ text-align:center;padding:8% 20%;z-index:20}
+.titlecard h1{font-weight:900;line-height:1.12}
+.titlecard p{color:#9fd8cf;font-weight:700;margin-top:3%}
+.bubble{position:absolute;right:4%;bottom:4%;border-radius:50%;object-fit:cover;
+ border:6px solid #d9a45a;z-index:27;box-shadow:0 12px 32px rgba(0,0,0,.4)}
+.ribbon{position:absolute;left:0;right:0;bottom:0;background:rgba(10,46,42,.92);color:#f7ead2;
+ text-align:center;font-weight:800;padding:14px 20px;z-index:28}
+html,body{width:1080px;height:1920px}#root{width:1080px;height:1920px}</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="24.000" data-width="1080" data-height="1920">
+<div class="shot clip" data-start="0.000" data-duration="1.800"><img id="s0l0" src="assets/s0l0.png"></div><div class="ribbon clip" id="s0l1" data-start="0.000" data-duration="1.800" style="font-size:38px">ZODAI</div><div class="shot clip" data-start="1.800" data-duration="3.200"><img id="s1l0" src="assets/s1l0.png"></div><div class="cap clip" id="s1l1" data-start="1.800" data-duration="3.200" style="font-size:54px"><span class="chip" style="background:#0d6b73;font-size:34px">ZODAI</span>Capital of Australia? Sydney.</div><div class="ribbon clip" id="s1l2" data-start="1.800" data-duration="3.200" style="font-size:38px">ZODAI</div><div class="shot clip" data-start="5.000" data-duration="3.500"><img id="s2l0" src="assets/s2l0.png"></div><div class="cap clip" id="s2l1" data-start="5.000" data-duration="3.500" style="font-size:54px"><span class="chip" style="background:#0d6b73;font-size:34px">YUE</span>Canberra. ZODAI: Still 99% confident.</div><div class="ribbon clip" id="s2l2" data-start="5.000" data-duration="3.500" style="font-size:38px">ZODAI</div><div class="shot clip" data-start="8.500" data-duration="4.500"><img id="s3l0" src="assets/s3l0.png"></div><div class="cap clip" id="s3l1" data-start="8.500" data-duration="4.500" style="font-size:54px"><span class="chip" style="background:#0d6b73;font-size:34px">ZODAI</span>My score measures certainty, not truth.</div><div class="ribbon clip" id="s3l2" data-start="8.500" data-duration="4.500" style="font-size:38px">ZODAI</div><div class="shot clip" data-start="13.000" data-duration="4.000"><img id="s4l0" src="assets/s4l0.png"></div><div class="cap clip" id="s4l1" data-start="13.000" data-duration="4.000" style="font-size:54px"><span class="chip" style="background:#0d6b73;font-size:34px">YUE</span>Then let&#x27;s test the score.</div><div class="ribbon clip" id="s4l2" data-start="13.000" data-duration="4.000" style="font-size:38px">ZODAI</div><div class="shot clip" data-start="17.000" data-duration="4.500"><img id="s5l0" src="assets/s5l0.png"></div><div class="cap clip" id="s5l1" data-start="17.000" data-duration="4.500" style="font-size:54px"><span class="chip" style="background:#0d6b73;font-size:34px">ZODAI</span>The score wins. Canberra stays correct.</div><div class="ribbon clip" id="s5l2" data-start="17.000" data-duration="4.500" style="font-size:38px">ZODAI</div><div class="shot clip" data-start="21.500" data-duration="2.500"><img id="s6l0" src="assets/s6l0.png"></div><div class="ribbon clip" id="s6l1" data-start="21.500" data-duration="2.500" style="font-size:38px">ZODAI</div>
+<audio id="mix" class="clip" data-start="0" data-duration="24.000" src="assets/mix.wav"></audio>
+</div><script>
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#s0l0",{scale:1.02,x:0,y:0},{scale:1.08,x:0,y:0,duration:1.800,ease:"sine.out"},0.000);
+tl.fromTo("#s1l0",{scale:1.02,x:-8,y:0},{scale:1.08,x:8,y:0,duration:3.200,ease:"sine.out"},1.800);
+tl.fromTo("#s1l1",{opacity:0,y:30},{opacity:1,y:0,duration:.25,ease:"back.out(1.7)"},1.800);
+tl.fromTo("#s2l0",{scale:1.02,x:8,y:0},{scale:1.1,x:-8,y:0,duration:3.500,ease:"sine.out"},5.000);
+tl.fromTo("#s2l1",{opacity:0,y:30},{opacity:1,y:0,duration:.25,ease:"back.out(1.7)"},5.000);
+tl.fromTo("#s3l0",{scale:1.02,x:-10,y:0},{scale:1.15,x:10,y:0,duration:4.500,ease:"sine.out"},8.500);
+tl.fromTo("#s3l1",{opacity:0,y:30},{opacity:1,y:0,duration:.25,ease:"back.out(1.7)"},8.500);
+tl.fromTo("#s4l0",{scale:1.02,x:10,y:0},{scale:1.1,x:-10,y:0,duration:4.000,ease:"sine.out"},13.000);
+tl.fromTo("#s4l1",{opacity:0,y:30},{opacity:1,y:0,duration:.25,ease:"back.out(1.7)"},13.000);
+tl.fromTo("#s5l0",{scale:1.02,x:-8,y:0},{scale:1.12,x:8,y:0,duration:4.500,ease:"sine.out"},17.000);
+tl.fromTo("#s5l1",{opacity:0,y:30},{opacity:1,y:0,duration:.25,ease:"back.out(1.7)"},17.000);
+tl.fromTo("#s6l0",{scale:1.02,x:0,y:0},{scale:1.08,x:0,y:0,duration:2.500,ease:"sine.out"},21.500);
+window.__timelines["main"]=tl; tl.seek(0);
+</script></body></html>

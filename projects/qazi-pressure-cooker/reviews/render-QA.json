@@ -1,0 +1,37 @@
+{
+  "file": "/Users/qadro/Documents/Code/StudioAgent/projects/qazi-pressure-cooker/renders/kazito-keer-pressure-cooker-v3.mp4",
+  "sha256": "6abb66f1a2a3564439aae4738c0ab33d07e78f0f7f9cc348495777e22d19f5db",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "20.100000",
+      "size": "27881699"
+    }
+  },
+  "loudness_input_i_lufs": "-17.50",
+  "loudness_ok": true,
+  "hyperframes_check_tail": [
+    "[hyperframes] check: checking samples",
+    "[hyperframes] check: analyze 0/3",
+    "[hyperframes] check: analyzing the samples",
+    "[hyperframes] check: analyze 1/3",
+    "[hyperframes] check: analyze 2/3"
+  ],
+  "contact_sheet": "/Users/qadro/Documents/Code/StudioAgent/projects/qazi-pressure-cooker/renders/kazito-keer-pressure-cooker-v3-contact.jpg",
+  "duration_seconds": 20
+}

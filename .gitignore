@@ -2,3 +2,5 @@ registry/*.json
 !registry/fail-log.json
 !registry/score-log.json
 __pycache__/
+node_modules/
+registry/archive.jsonl

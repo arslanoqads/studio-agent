@@ -36,9 +36,83 @@ Do not claim the video is rendered until all of these are true:
   finished-cut audit.
 - Final review scores and the gate result are logged before delivery.
 
-If the current environment cannot satisfy these checks, stop at the render
-manifest and report the missing provider capability. Never present a mockup as
-the deliverable.
+If a preferred provider is unavailable, use the fallback ladder below. Do not
+stop merely because Gemini, Muse, an API key, or a provider account is absent.
+Never present a mockup as the deliverable.
+
+## Fallback mode when no external agent is available
+
+If Gemini, GPT, Muse, or another external reviewer/provider is unavailable,
+continue in **self-fallback mode** instead of stopping.
+
+In self-fallback mode, Studio Agent:
+
+1. Performs the cold script audit itself with zero-context discipline and logs
+   `source: self_fallback_script_audit`.
+2. Improves and rescored the script up to three times using the same prompts and
+   gates; it must not inflate scores to make the build pass.
+3. Uses the available image-generation tool for character sheets and plates.
+   If animated scene assets are unavailable, use static full-span plates with
+   deliberate crops, cuts, overlays, and timing, and label the limitation.
+4. Always solves narration through this fallback ladder: preferred voice/audio
+   tool; local system TTS; another installed speech engine; then user-supplied
+   audio as the last resort. Never leave a required narration track silent.
+   Distinct voices may come from natural voices, but never pitch-shift or
+   formant-process a voice.
+5. Uses HyperFrames/FFmpeg for the render and performs the animatic and
+   finished-cut audits itself, watching and listening
+   to the actual rendered file, and logs `source: self_fallback_video_audit`.
+6. Runs the same ≥7 script/animatic gates and >6 final gate. A self-audit is
+   not permission to waive a failure.
+
+Every self-fallback score and build must be labeled in the score log and final
+report. When an external cold review becomes available later, it may replace
+the self-fallback review before release; the external review must be fresh and
+zero-context.
+
+Human taste approval is the final authority. Studio Agent may deliver a gated
+candidate, but it never treats its own approval as the user's approval to
+publish.
+
+## Character wrapper and audio hard gates
+
+Every character or series with a defined intro/outro must provide those
+wrapper assets in the project package before final render. The manifest must
+contain explicit full-frame intro and outro timeline shots, with their exact
+durations and asset paths. A signature ribbon or caption is not an intro/outro
+and cannot satisfy this gate. If the official package is unavailable, create a
+temporary wrapper only when clearly labelled, and report that it is not the
+official brand treatment.
+
+Narration is a deliverable, not an optional audio stream. Before release:
+
+- Generate story-specific speech through the preferred voice tool, local TTS,
+  another installed speech engine, or user audio in that order.
+- Verify the narration file itself with `ffprobe`; a zero-byte, malformed,
+  placeholder, unrelated, or music-only file fails.
+- Listen to the final rendered file, and confirm the spoken words match the
+  final script, captions, speaker labels, and timing. Do not count a technically
+  present but unrelated sample voice as narration.
+- Verify the final MP4 has video plus AAC audio, expected duration, and the
+  normalized loudness target. Record the narration source and verification in
+  `reviews/render-QA.json`.
+
+## Independent evaluator protocol
+
+The builder must review its own work as a fresh cold evaluator after rendering,
+with no reliance on the authoring context. Use the retention and comedy timing
+prompts and write a review artifact containing the top five timestamped fixes.
+At minimum inspect:
+
+1. Is the branded intro visibly present in the first frame?
+2. Is the hook understandable within two seconds?
+3. Does every beat change the situation, reaction, or comic meaning?
+4. Is the payoff caused by the established rule rather than merely stated?
+5. Is the branded outro a real end card with no dead air?
+6. Is story-specific narration audible and synchronized?
+
+If any critical item fails, the build is `REWORK_REQUIRED`, not final. Rebuild
+with a fresh filename, rerun the evaluator, and only then apply the final gate.
 
 ## Gates (hard rules, no silent pass)
 

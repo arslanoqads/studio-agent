@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "title": "Kazito Keer and the Pressure Cooker",
+  "source_story": "input/story.txt",
+  "pack": "regional",
+  "signature": "KAZITO MODE",
+  "caption_language": "english",
+  "status": "production_spec_ready",
+  "irony_one_sentence": "The comeback singer finally finds a duet partner that can whistle on cue.",
+  "audio_mode": "generated",
+  "gates": {"script": "pending", "animatic": "pending", "final": "pending"}
+}

@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "historyId": "563a4683-027d-4aa4-bc74-5791c35e0614",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/gsap.min.js": {
+      "hash": "3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b",
+      "content": "/tmp/hyperframes-cache/history/563a4683-027d-4aa4-bc74-5791c35e0614/blobs/3d/3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b"
+    },
+    "hyperframes.json": {
+      "hash": "ba0728ef36c2dd769d9d113d448e62d32e4df982bd7c627ba73f707c34a9b3b3",
+      "content": "/tmp/hyperframes-cache/history/563a4683-027d-4aa4-bc74-5791c35e0614/blobs/ba/ba0728ef36c2dd769d9d113d448e62d32e4df982bd7c627ba73f707c34a9b3b3"
+    },
+    "index.html": {
+      "hash": "0d08868145f0010947495ca5bfd4a67d42f02813bb378c738a59864fd54a42ee",
+      "content": "/tmp/hyperframes-cache/history/563a4683-027d-4aa4-bc74-5791c35e0614/blobs/0d/0d08868145f0010947495ca5bfd4a67d42f02813bb378c738a59864fd54a42ee"
+    },
+    "meta.json": {
+      "hash": "1cb3ef99b73358ae678c4eee2aa961aa2efaff203733d27e2ec2ead9dd4e921e",
+      "content": "/tmp/hyperframes-cache/history/563a4683-027d-4aa4-bc74-5791c35e0614/blobs/1c/1cb3ef99b73358ae678c4eee2aa961aa2efaff203733d27e2ec2ead9dd4e921e"
+    },
+    "assets/mix.wav": {
+      "hash": "bce192f08404a5a85ea1f58a14e46af80010eda67799ff20720e27ac3fee02bd",
+      "content": "/tmp/hyperframes-cache/history/563a4683-027d-4aa4-bc74-5791c35e0614/blobs/bc/bce192f08404a5a85ea1f58a14e46af80010eda67799ff20720e27ac3fee02bd"
+    },
+    "assets/s0l0.png": {
+      "hash": "ddd8cc5b0fa12cb49eab095f556ae4a74be6a5974fbdb08a1127d01e6291f953",
+      "content": "/tmp/hyperframes-cache/history/563a4683-027d-4aa4-bc74-5791c35e0614/blobs/dd/ddd8cc5b0fa12cb49eab095f556ae4a74be6a5974fbdb08a1127d01e6291f953"
+    },
+    "assets/s1l0.png": {
+      "hash": "a7600bbd71a8a683f3ec321a684f2be33bc222d0fe374c865c93d4258040389b",
+      "content": "/tmp/hyperframes-cache/history/563a4683-027d-4aa4-bc74-5791c35e0614/blobs/a7/a7600bbd71a8a683f3ec321a684f2be33bc222d0fe374c865c93d4258040389b"
+    },
+    "assets/s2l0.png": {
+      "hash": "6977aabcaff3956660935db033089c5e05834230fcd0733e107eb75b65f09ec3",
+      "content": "/tmp/hyperframes-cache/history/563a4683-027d-4aa4-bc74-5791c35e0614/blobs/69/6977aabcaff3956660935db033089c5e05834230fcd0733e107eb75b65f09ec3"
+    },
+    "assets/s3l0.png": {
+      "hash": "6977aabcaff3956660935db033089c5e05834230fcd0733e107eb75b65f09ec3",
+      "content": "/tmp/hyperframes-cache/history/563a4683-027d-4aa4-bc74-5791c35e0614/blobs/69/6977aabcaff3956660935db033089c5e05834230fcd0733e107eb75b65f09ec3"
+    },
+    "assets/s4l0.png": {
+      "hash": "a7600bbd71a8a683f3ec321a684f2be33bc222d0fe374c865c93d4258040389b",
+      "content": "/tmp/hyperframes-cache/history/563a4683-027d-4aa4-bc74-5791c35e0614/blobs/a7/a7600bbd71a8a683f3ec321a684f2be33bc222d0fe374c865c93d4258040389b"
+    },
+    "assets/s5l0.png": {
+      "hash": "bd5278c42fff4a14215ed4487695ef42b979a7bbd75fdfa55cee47d2ace790bc",
+      "content": "/tmp/hyperframes-cache/history/563a4683-027d-4aa4-bc74-5791c35e0614/blobs/bd/bd5278c42fff4a14215ed4487695ef42b979a7bbd75fdfa55cee47d2ace790bc"
+    },
+    "assets/s6l0.png": {
+      "hash": "0e71e9c1fa756059a582820df9285a750c230e6ffb11041f725d423d35cac544",
+      "content": "/tmp/hyperframes-cache/history/563a4683-027d-4aa4-bc74-5791c35e0614/blobs/0e/0e71e9c1fa756059a582820df9285a750c230e6ffb11041f725d423d35cac544"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "49c1ed46-e184-4da0-a707-bfa341a4b8ec"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "49c1ed46-e184-4da0-a707-bfa341a4b8ec",
+        "scope": "project",
+        "report": "/Users/qadro/Documents/Code/StudioAgent/projects/confidently-wrong/renders/.hf-master_builder/.hyperframes/artifacts/checks/49c1ed46-e184-4da0-a707-bfa341a4b8ec.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "faces": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1798912517697,
+        "contentHash": "1250a2acb75480e249151bc2a8fceaf8ed5f21b29f778ab187068f85dfc53710",
+        "revision": null,
+        "inputFingerprint": "591c73e48484938c0ca4ee30f1fb59f212f82649fb381af9158534dd2d3f41e1",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "b33f132a-b3c2-41d5-bc78-028ae30edb4d",
+      "completedAt": 1798912539196,
+      "output": "/Users/qadro/Documents/Code/StudioAgent/projects/confidently-wrong/renders/.hf-master_builder/render-raw.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

@@ -1,0 +1,14 @@
+{
+  "title":"Confidently Wrong",
+  "spine":"ZodAI wants to be correct; its frozen confidence badge rewards certainty instead; the answer changes; confidence wins the trophy while correctness sits separately.",
+  "but_therefore":["Que asks a geography question, but ZodAI answers incorrectly.","Yue supplies the correction, therefore ZodAI swaps the card.","The badge refuses to change, therefore Ori tests whether confidence means anything.","ZodAI answers certainly, therefore the group turns the score into the quiz subject.","The trophy rewards confidence, but the correct card remains outside the celebration."],
+  "hook_contract":"Frame 1 shows the oversized 99% CONFIDENT badge before the first answer.",
+  "scope_axe":"Four characters, two answer cards, one badge, one trophy, one correct pile.",
+  "beats":[
+    {"id":"b1","function":"hook","start":0,"end":3,"dialogue":"Que: Capital of Australia? ZodAI: Sydney!","change":"Sydney card appears under unchanged 99% badge."},
+    {"id":"b2","function":"reversal","start":3,"end":7,"dialogue":"Yue: Canberra. ZodAI: Still ninety-nine percent!","change":"Answer swaps; confidence badge stays fixed."},
+    {"id":"b3","function":"escalation","start":7,"end":12,"dialogue":"Ori: Were both answers ninety-nine percent certain? ZodAI: Certainly.","change":"Badge performs a tiny fake reconsideration and resets."},
+    {"id":"b4","function":"build","start":12,"end":15,"dialogue":"Yue: Perhaps the score needs its own quiz.","change":"Ori reaches for a trophy; badge becomes the subject."},
+    {"id":"b5","function":"payoff","start":15,"end":21,"dialogue":"ZodAI: I'm ninety-nine percent sure I deserve that.","change":"MOST CONFIDENT trophy celebrates while Canberra enters the correct pile."}
+  ]
+}

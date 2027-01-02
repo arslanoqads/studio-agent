@@ -90,7 +90,7 @@ def enforce_gate(project, title, story_text, scores, args):
 
 CSS = """
 *{margin:0;padding:0;box-sizing:border-box}
-html,body{overflow:hidden;background:#10201c;font-family:'Noto Sans Display',system-ui,sans-serif}
+html,body{overflow:hidden;background:#10201c;font-family:'Inter',system-ui,sans-serif}
 #root{position:relative;overflow:hidden;background:#f7ead2}
 .shot{position:absolute;inset:0;overflow:hidden}
 .shot img{width:100%;height:100%;object-fit:cover;display:block;will-change:transform}

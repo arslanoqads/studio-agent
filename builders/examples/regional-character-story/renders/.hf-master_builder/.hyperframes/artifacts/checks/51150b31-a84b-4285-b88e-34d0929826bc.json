@@ -1,0 +1,441 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 6,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"shot\" data-start=\"0.000\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/builders/examples/regional-character-story/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"shot\" data-start=\"3.000\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/builders/examples/regional-character-story/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"shot\" data-start=\"6.000\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/builders/examples/regional-character-story/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "info",
+        "message": "This HTML file has 9 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/builders/examples/regional-character-story/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div> is a timeline element that contains nested <img id=\"s0l0\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/builders/examples/regional-character-story/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div> is a timeline element that contains nested <img id=\"s1l0\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/builders/examples/regional-character-story/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div> is a timeline element that contains nested <img id=\"s2l0\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/builders/examples/regional-character-story/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 6,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#s0l1",
+        "dataAttributes": {
+          "data-start": "0.000",
+          "data-duration": "3.000"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 98.88,
+          "y": 1715.05,
+          "width": 896.25,
+          "height": 65
+        },
+        "time": 0.5,
+        "rect": {
+          "left": 98.88,
+          "top": 1715.05,
+          "right": 995.13,
+          "bottom": 1780.05,
+          "width": 896.25,
+          "height": 65
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "KAKALake frozen. Kahwa still hot.",
+        "message": "<div> \"KAKALake frozen. Kahwa still hot.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 0.5,
+        "lastSeen": 2.5,
+        "occurrences": 3,
+        "heldMs": 2000,
+        "times": [
+          0.5,
+          1.5,
+          2.5
+        ]
+      },
+      {
+        "selector": "#s0l2",
+        "dataAttributes": {
+          "data-start": "0.000",
+          "data-duration": "3.000"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 482.69,
+          "y": 1860,
+          "width": 114.62,
+          "height": 46
+        },
+        "time": 0.5,
+        "rect": {
+          "left": 482.69,
+          "top": 1860,
+          "right": 597.31,
+          "bottom": 1906,
+          "width": 114.62,
+          "height": 46
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "KAKA",
+        "message": "<div> \"KAKA\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 0.5,
+        "lastSeen": 2.5,
+        "occurrences": 3,
+        "heldMs": 2000,
+        "times": [
+          0.5,
+          1.5,
+          2.5
+        ]
+      },
+      {
+        "selector": "#s1l1",
+        "dataAttributes": {
+          "data-start": "3.000",
+          "data-duration": "3.000"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 103.03,
+          "y": 1651.33,
+          "width": 887.92,
+          "height": 131.76
+        },
+        "time": 3.5,
+        "rect": {
+          "left": 103.03,
+          "top": 1651.33,
+          "right": 990.95,
+          "bottom": 1783.09,
+          "width": 887.92,
+          "height": 131.76
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "KAKAThey cleared the main road. Not my lane.",
+        "message": "<div> \"KAKAThey cleared the main road. Not my lane.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.5,
+        "lastSeen": 5.5,
+        "occurrences": 3,
+        "heldMs": 2000,
+        "times": [
+          3.5,
+          4.5,
+          5.5
+        ]
+      },
+      {
+        "selector": "#s1l2",
+        "dataAttributes": {
+          "data-start": "3.000",
+          "data-duration": "3.000"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 482.69,
+          "y": 1860,
+          "width": 114.62,
+          "height": 46
+        },
+        "time": 3.5,
+        "rect": {
+          "left": 482.69,
+          "top": 1860,
+          "right": 597.31,
+          "bottom": 1906,
+          "width": 114.62,
+          "height": 46
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "KAKA",
+        "message": "<div> \"KAKA\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.5,
+        "lastSeen": 5.5,
+        "occurrences": 3,
+        "heldMs": 2000,
+        "times": [
+          3.5,
+          4.5,
+          5.5
+        ]
+      },
+      {
+        "selector": "#s2l1",
+        "dataAttributes": {
+          "data-start": "6.000",
+          "data-duration": "3.000"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 119.97,
+          "y": 1651.33,
+          "width": 854.05,
+          "height": 131.76
+        },
+        "time": 6.5,
+        "rect": {
+          "left": 119.97,
+          "top": 1651.33,
+          "right": 974.02,
+          "bottom": 1783.09,
+          "width": 854.05,
+          "height": 131.76
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "KAKASnow came, and so did the bill!",
+        "message": "<div> \"KAKASnow came, and so did the bill!\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 6.5,
+        "lastSeen": 8.967,
+        "occurrences": 4,
+        "heldMs": 2467.0000000000005,
+        "times": [
+          6.5,
+          7.5,
+          8.5,
+          8.967
+        ]
+      },
+      {
+        "selector": "#s2l2",
+        "dataAttributes": {
+          "data-start": "6.000",
+          "data-duration": "3.000"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 482.69,
+          "y": 1860,
+          "width": 114.62,
+          "height": 46
+        },
+        "time": 6.5,
+        "rect": {
+          "left": 482.69,
+          "top": 1860,
+          "right": 597.31,
+          "bottom": 1906,
+          "width": 114.62,
+          "height": 46
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "KAKA",
+        "message": "<div> \"KAKA\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 6.5,
+        "lastSeen": 8.967,
+        "occurrences": 4,
+        "heldMs": 2467.0000000000005,
+        "times": [
+          6.5,
+          7.5,
+          8.5,
+          8.967
+        ]
+      }
+    ],
+    "duration": 9,
+    "samples": [
+      0.5,
+      1.5,
+      2.5,
+      3.5,
+      4.5,
+      5.5,
+      6.5,
+      7.5,
+      8.5,
+      8.967
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 6,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0.5,
+      2.5,
+      4.5,
+      6.5,
+      8.5
+    ],
+    "checked": 15,
+    "passed": 15
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 72
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

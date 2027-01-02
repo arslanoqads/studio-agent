@@ -11,5 +11,274 @@
     "date": "2027-01-02",
     "builder": "master_builder",
     "override": null
+  },
+  {
+    "title": "Frozen Lake, Hot Kahwa",
+    "hash": "ac55786b63bdc71a46fa0855cec9fb75207764b209dd967b003d6645128bb550",
+    "stage": "final",
+    "scores": {
+      "clarity": 8,
+      "comedy": 7,
+      "watchability": 7.5
+    },
+    "date": "2027-01-02",
+    "builder": "reel_builder",
+    "override": null
+  },
+  {
+    "title": "Frozen Lake, Hot Kahwa",
+    "hash": "ac55786b63bdc71a46fa0855cec9fb75207764b209dd967b003d6645128bb550",
+    "stage": "final",
+    "scores": {
+      "clarity": 8,
+      "comedy": 7,
+      "watchability": 7.5
+    },
+    "date": "2027-01-02",
+    "builder": "master_builder",
+    "override": null
+  },
+  {
+    "title": "Frozen Lake, Hot Kahwa",
+    "hash": "ac55786b63bdc71a46fa0855cec9fb75207764b209dd967b003d6645128bb550",
+    "stage": "final",
+    "scores": {
+      "clarity": 8,
+      "comedy": 7,
+      "watchability": 7.5
+    },
+    "date": "2027-01-02",
+    "builder": "master_builder",
+    "override": null
+  },
+  {
+    "title": "Frozen Lake, Hot Kahwa",
+    "hash": "ac55786b63bdc71a46fa0855cec9fb75207764b209dd967b003d6645128bb550",
+    "stage": "final",
+    "scores": {
+      "clarity": 8,
+      "comedy": 7,
+      "watchability": 7.5
+    },
+    "date": "2027-01-02",
+    "builder": "master_builder",
+    "override": null
+  },
+  {
+    "title": "Frozen Lake, Hot Kahwa",
+    "hash": "ac55786b63bdc71a46fa0855cec9fb75207764b209dd967b003d6645128bb550",
+    "stage": "final",
+    "scores": {
+      "clarity": 8,
+      "comedy": 7,
+      "watchability": 7.5
+    },
+    "date": "2027-01-02",
+    "builder": "master_builder",
+    "override": null
+  },
+  {
+    "title": "Frozen Lake, Hot Kahwa",
+    "hash": "ac55786b63bdc71a46fa0855cec9fb75207764b209dd967b003d6645128bb550",
+    "stage": "final",
+    "scores": {
+      "clarity": 8,
+      "comedy": 7,
+      "watchability": 7.5
+    },
+    "date": "2027-01-02",
+    "builder": "master_builder",
+    "override": null
+  },
+  {
+    "title": "Frozen Lake, Hot Kahwa",
+    "hash": "ac55786b63bdc71a46fa0855cec9fb75207764b209dd967b003d6645128bb550",
+    "stage": "final",
+    "scores": {
+      "clarity": 8,
+      "comedy": 7,
+      "watchability": 7.5
+    },
+    "date": "2027-01-02",
+    "builder": "master_builder",
+    "override": null
+  },
+  {
+    "title": "Frozen Lake, Hot Kahwa",
+    "hash": "ac55786b63bdc71a46fa0855cec9fb75207764b209dd967b003d6645128bb550",
+    "stage": "final",
+    "scores": {
+      "clarity": 8,
+      "comedy": 7,
+      "watchability": 7.5
+    },
+    "date": "2027-01-02",
+    "builder": "master_builder",
+    "override": null
+  },
+  {
+    "title": "Frozen Lake, Hot Kahwa",
+    "hash": "ac55786b63bdc71a46fa0855cec9fb75207764b209dd967b003d6645128bb550",
+    "stage": "final",
+    "scores": {
+      "clarity": 8,
+      "comedy": 7,
+      "watchability": 7.5
+    },
+    "date": "2027-01-02",
+    "builder": "master_builder",
+    "override": null
+  },
+  {
+    "title": "Kazito Keer and the Pressure Cooker",
+    "hash": "874850116024d3259aab79bef3e92c68db253c3852f80663fa87a1e5fab4c2f6",
+    "stage": "script",
+    "scores": {
+      "clarity": 8.0,
+      "comedy": 7.5,
+      "watchability": 8.0
+    },
+    "date": "2027-01-02"
+  },
+  {
+    "title": "Kazito Keer and the Pressure Cooker",
+    "hash": "874850116024d3259aab79bef3e92c68db253c3852f80663fa87a1e5fab4c2f6",
+    "stage": "final",
+    "scores": {
+      "clarity": 8,
+      "comedy": 7.5,
+      "watchability": 8
+    },
+    "date": "2027-01-02",
+    "builder": "master_builder",
+    "override": null
+  },
+  {
+    "title": "Kazito Keer and the Pressure Cooker",
+    "hash": "874850116024d3259aab79bef3e92c68db253c3852f80663fa87a1e5fab4c2f6",
+    "stage": "final",
+    "scores": {
+      "clarity": 8,
+      "comedy": 7.5,
+      "watchability": 8
+    },
+    "date": "2027-01-02",
+    "builder": "master_builder",
+    "override": null
+  },
+  {
+    "title": "Kazito Keer and the Pressure Cooker",
+    "hash": "874850116024d3259aab79bef3e92c68db253c3852f80663fa87a1e5fab4c2f6",
+    "stage": "final",
+    "scores": {
+      "clarity": 8,
+      "comedy": 7.5,
+      "watchability": 8
+    },
+    "date": "2027-01-02",
+    "builder": "master_builder",
+    "override": null
+  },
+  {
+    "title": "Confidently Wrong",
+    "hash": "f0b546b3b1908482fd91d4b59d2790e838b3d9dcb62b99bcc316c24d2f50f6de",
+    "stage": "script",
+    "scores": {
+      "clarity": 8.5,
+      "comedy": 8.0,
+      "watchability": 8.0
+    },
+    "date": "2027-01-02"
+  },
+  {
+    "title": "Confidently Wrong",
+    "hash": "f0b546b3b1908482fd91d4b59d2790e838b3d9dcb62b99bcc316c24d2f50f6de",
+    "stage": "final",
+    "scores": {
+      "clarity": 8.5,
+      "comedy": 8,
+      "watchability": 8
+    },
+    "date": "2027-01-02",
+    "builder": "master_builder",
+    "override": null
+  },
+  {
+    "title": "Confidently Wrong",
+    "hash": "f0b546b3b1908482fd91d4b59d2790e838b3d9dcb62b99bcc316c24d2f50f6de",
+    "stage": "final",
+    "scores": {
+      "clarity": 8.5,
+      "comedy": 8,
+      "watchability": 8
+    },
+    "date": "2027-01-02",
+    "builder": "master_builder",
+    "override": null
+  },
+  {
+    "title": "Confidently Wrong",
+    "hash": "f0b546b3b1908482fd91d4b59d2790e838b3d9dcb62b99bcc316c24d2f50f6de",
+    "stage": "final",
+    "scores": {
+      "clarity": 8.5,
+      "comedy": 8,
+      "watchability": 8
+    },
+    "date": "2027-01-02",
+    "builder": "master_builder",
+    "override": null
+  },
+  {
+    "title": "Confidently Wrong",
+    "hash": "f0b546b3b1908482fd91d4b59d2790e838b3d9dcb62b99bcc316c24d2f50f6de",
+    "stage": "final",
+    "scores": {
+      "clarity": 8.5,
+      "comedy": 8,
+      "watchability": 8
+    },
+    "date": "2027-01-02",
+    "builder": "master_builder",
+    "override": null
+  },
+  {
+    "title": "Confidently Wrong",
+    "hash": "f0b546b3b1908482fd91d4b59d2790e838b3d9dcb62b99bcc316c24d2f50f6de",
+    "stage": "final",
+    "scores": {
+      "clarity": 8.5,
+      "comedy": 8,
+      "watchability": 8
+    },
+    "date": "2027-01-02",
+    "builder": "master_builder",
+    "override": null
+  },
+  {
+    "title": "Confidently Wrong",
+    "hash": "f0b546b3b1908482fd91d4b59d2790e838b3d9dcb62b99bcc316c24d2f50f6de",
+    "stage": "final",
+    "scores": {
+      "clarity": 8.5,
+      "comedy": 8,
+      "watchability": 8
+    },
+    "date": "2027-01-02",
+    "builder": "master_builder",
+    "override": null
+  },
+  {
+    "title": "Confidently Wrong",
+    "hash": "f0b546b3b1908482fd91d4b59d2790e838b3d9dcb62b99bcc316c24d2f50f6de",
+    "stage": "final",
+    "scores": {
+      "clarity": 8.5,
+      "comedy": 8,
+      "watchability": 8
+    },
+    "date": "2027-01-02",
+    "builder": "master_builder",
+    "override": null
   }
 ]

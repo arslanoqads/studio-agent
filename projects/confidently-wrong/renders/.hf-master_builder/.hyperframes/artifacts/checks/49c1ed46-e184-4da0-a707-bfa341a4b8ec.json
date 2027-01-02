@@ -1,0 +1,770 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 14,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"shot\" data-start=\"0.000\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/confidently-wrong/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"shot\" data-start=\"1.800\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/confidently-wrong/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"shot\" data-start=\"5.000\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/confidently-wrong/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"shot\" data-start=\"8.500\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/confidently-wrong/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"shot\" data-start=\"13.000\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/confidently-wrong/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"shot\" data-start=\"17.000\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/confidently-wrong/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"shot\" data-start=\"21.500\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/confidently-wrong/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "info",
+        "message": "This HTML file has 19 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/confidently-wrong/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div> is a timeline element that contains nested <img id=\"s0l0\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/confidently-wrong/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div> is a timeline element that contains nested <img id=\"s1l0\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/confidently-wrong/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div> is a timeline element that contains nested <img id=\"s2l0\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/confidently-wrong/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div> is a timeline element that contains nested <img id=\"s3l0\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/confidently-wrong/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div> is a timeline element that contains nested <img id=\"s4l0\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/confidently-wrong/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div> is a timeline element that contains nested <img id=\"s5l0\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/confidently-wrong/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div> is a timeline element that contains nested <img id=\"s6l0\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/confidently-wrong/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 12,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#s0l1",
+        "dataAttributes": {
+          "data-start": "0.000",
+          "data-duration": "1.800"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 480.14,
+          "y": 1860,
+          "width": 119.72,
+          "height": 46
+        },
+        "time": 1.333,
+        "rect": {
+          "left": 480.14,
+          "top": 1860,
+          "right": 599.86,
+          "bottom": 1906,
+          "width": 119.72,
+          "height": 46
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ZODAI",
+        "message": "<div> \"ZODAI\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.333,
+        "lastSeen": 1.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.333
+        ]
+      },
+      {
+        "selector": "#s1l1",
+        "dataAttributes": {
+          "data-start": "1.800",
+          "data-duration": "3.200"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 199.55,
+          "y": 1651.33,
+          "width": 694.89,
+          "height": 131.76
+        },
+        "time": 4,
+        "rect": {
+          "left": 199.55,
+          "top": 1651.33,
+          "right": 894.44,
+          "bottom": 1783.09,
+          "width": 694.89,
+          "height": 131.76
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ZODAICapital of Australia? Sydney.",
+        "message": "<div> \"ZODAICapital of Australia? Sydney.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4,
+        "lastSeen": 4,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4
+        ]
+      },
+      {
+        "selector": "#s1l2",
+        "dataAttributes": {
+          "data-start": "1.800",
+          "data-duration": "3.200"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 480.14,
+          "y": 1860,
+          "width": 119.72,
+          "height": 46
+        },
+        "time": 4,
+        "rect": {
+          "left": 480.14,
+          "top": 1860,
+          "right": 599.86,
+          "bottom": 1906,
+          "width": 119.72,
+          "height": 46
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ZODAI",
+        "message": "<div> \"ZODAI\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4,
+        "lastSeen": 4,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4
+        ]
+      },
+      {
+        "selector": "#s2l1",
+        "dataAttributes": {
+          "data-start": "5.000",
+          "data-duration": "3.500"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 133.09,
+          "y": 1651.33,
+          "width": 827.82,
+          "height": 131.76
+        },
+        "time": 6.667,
+        "rect": {
+          "left": 133.09,
+          "top": 1651.33,
+          "right": 960.91,
+          "bottom": 1783.09,
+          "width": 827.82,
+          "height": 131.76
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "YUECanberra. ZODAI: Still 99% confident.",
+        "message": "<div> \"YUECanberra. ZODAI: Still 99% confident.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 6.667,
+        "lastSeen": 6.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.667
+        ]
+      },
+      {
+        "selector": "#s2l2",
+        "dataAttributes": {
+          "data-start": "5.000",
+          "data-duration": "3.500"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 480.14,
+          "y": 1860,
+          "width": 119.72,
+          "height": 46
+        },
+        "time": 6.667,
+        "rect": {
+          "left": 480.14,
+          "top": 1860,
+          "right": 599.86,
+          "bottom": 1906,
+          "width": 119.72,
+          "height": 46
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ZODAI",
+        "message": "<div> \"ZODAI\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 6.667,
+        "lastSeen": 6.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.667
+        ]
+      },
+      {
+        "selector": "#s3l1",
+        "dataAttributes": {
+          "data-start": "8.500",
+          "data-duration": "4.500"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 209.42,
+          "y": 1651.33,
+          "width": 675.14,
+          "height": 131.76
+        },
+        "time": 9.333,
+        "rect": {
+          "left": 209.42,
+          "top": 1651.33,
+          "right": 884.56,
+          "bottom": 1783.09,
+          "width": 675.14,
+          "height": 131.76
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ZODAIMy score measures certainty, not truth.",
+        "message": "<div> \"ZODAIMy score measures certainty, not truth.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.333,
+        "lastSeen": 12,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          9.333,
+          12
+        ]
+      },
+      {
+        "selector": "#s3l2",
+        "dataAttributes": {
+          "data-start": "8.500",
+          "data-duration": "4.500"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 480.14,
+          "y": 1860,
+          "width": 119.72,
+          "height": 46
+        },
+        "time": 9.333,
+        "rect": {
+          "left": 480.14,
+          "top": 1860,
+          "right": 599.86,
+          "bottom": 1906,
+          "width": 119.72,
+          "height": 46
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ZODAI",
+        "message": "<div> \"ZODAI\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.333,
+        "lastSeen": 12,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          9.333,
+          12
+        ]
+      },
+      {
+        "selector": "#s4l1",
+        "dataAttributes": {
+          "data-start": "13.000",
+          "data-duration": "4.000"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 161.17,
+          "y": 1715.05,
+          "width": 771.66,
+          "height": 65
+        },
+        "time": 14.667,
+        "rect": {
+          "left": 161.17,
+          "top": 1715.05,
+          "right": 932.83,
+          "bottom": 1780.05,
+          "width": 771.66,
+          "height": 65
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "YUEThen let's test the score.",
+        "message": "<div> \"YUEThen let's test the score.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 14.667,
+        "lastSeen": 14.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.667
+        ]
+      },
+      {
+        "selector": "#s4l2",
+        "dataAttributes": {
+          "data-start": "13.000",
+          "data-duration": "4.000"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 480.14,
+          "y": 1860,
+          "width": 119.72,
+          "height": 46
+        },
+        "time": 14.667,
+        "rect": {
+          "left": 480.14,
+          "top": 1860,
+          "right": 599.86,
+          "bottom": 1906,
+          "width": 119.72,
+          "height": 46
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ZODAI",
+        "message": "<div> \"ZODAI\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 14.667,
+        "lastSeen": 14.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.667
+        ]
+      },
+      {
+        "selector": "#s5l1",
+        "dataAttributes": {
+          "data-start": "17.000",
+          "data-duration": "4.500"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 130.08,
+          "y": 1651.33,
+          "width": 833.84,
+          "height": 131.76
+        },
+        "time": 17.333,
+        "rect": {
+          "left": 130.08,
+          "top": 1651.33,
+          "right": 963.92,
+          "bottom": 1783.09,
+          "width": 833.84,
+          "height": 131.76
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ZODAIThe score wins. Canberra stays correct.",
+        "message": "<div> \"ZODAIThe score wins. Canberra stays correct.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.333,
+        "lastSeen": 20,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          17.333,
+          20
+        ]
+      },
+      {
+        "selector": "#s5l2",
+        "dataAttributes": {
+          "data-start": "17.000",
+          "data-duration": "4.500"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 480.14,
+          "y": 1860,
+          "width": 119.72,
+          "height": 46
+        },
+        "time": 17.333,
+        "rect": {
+          "left": 480.14,
+          "top": 1860,
+          "right": 599.86,
+          "bottom": 1906,
+          "width": 119.72,
+          "height": 46
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ZODAI",
+        "message": "<div> \"ZODAI\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.333,
+        "lastSeen": 20,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          17.333,
+          20
+        ]
+      },
+      {
+        "selector": "#s6l1",
+        "dataAttributes": {
+          "data-start": "21.500",
+          "data-duration": "2.500"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 480.14,
+          "y": 1860,
+          "width": 119.72,
+          "height": 46
+        },
+        "time": 22.667,
+        "rect": {
+          "left": 480.14,
+          "top": 1860,
+          "right": 599.86,
+          "bottom": 1906,
+          "width": 119.72,
+          "height": 46
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ZODAI",
+        "message": "<div> \"ZODAI\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 22.667,
+        "lastSeen": 23.967,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          22.667,
+          23.967
+        ]
+      }
+    ],
+    "duration": 24,
+    "samples": [
+      1.333,
+      4,
+      6.667,
+      9.333,
+      12,
+      14.667,
+      17.333,
+      20,
+      22.667,
+      23.967
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 12,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.333,
+      6.667,
+      12,
+      17.333,
+      22.667
+    ],
+    "checked": 11,
+    "passed": 11
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 192
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

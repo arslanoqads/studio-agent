@@ -1,0 +1,641 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 10,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"shot\" data-start=\"0.000\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/qazi-pressure-cooker/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"shot\" data-start=\"3.000\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/qazi-pressure-cooker/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"shot\" data-start=\"7.000\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/qazi-pressure-cooker/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"shot\" data-start=\"11.000\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/qazi-pressure-cooker/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<div class=\"shot\" data-start=\"15.000\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/qazi-pressure-cooker/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "info",
+        "message": "This HTML file has 15 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/qazi-pressure-cooker/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div> is a timeline element that contains nested <img id=\"s0l0\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/qazi-pressure-cooker/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div> is a timeline element that contains nested <img id=\"s1l0\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/qazi-pressure-cooker/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div> is a timeline element that contains nested <img id=\"s2l0\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/qazi-pressure-cooker/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div> is a timeline element that contains nested <img id=\"s3l0\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/qazi-pressure-cooker/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div> is a timeline element that contains nested <img id=\"s4l0\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/qadro/Documents/Code/StudioAgent/projects/qazi-pressure-cooker/renders/.hf-master_builder/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 10,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#s0l1",
+        "dataAttributes": {
+          "data-start": "0.000",
+          "data-duration": "3.000"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 106.16,
+          "y": 1651.33,
+          "width": 881.67,
+          "height": 131.76
+        },
+        "time": 1.111,
+        "rect": {
+          "left": 106.16,
+          "top": 1651.33,
+          "right": 987.83,
+          "bottom": 1783.09,
+          "width": 881.67,
+          "height": 131.76
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "KAZITOKAZITO KEER: TONIGHT... THE COMEBACK BEGIN",
+        "message": "<div> \"KAZITOKAZITO KEER: TONIGHT... THE COMEBACK BEGIN\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.111,
+        "lastSeen": 1.111,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.111
+        ]
+      },
+      {
+        "selector": "#s0l2",
+        "dataAttributes": {
+          "data-start": "0.000",
+          "data-duration": "3.000"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 404.02,
+          "y": 1860,
+          "width": 271.95,
+          "height": 46
+        },
+        "time": 1.111,
+        "rect": {
+          "left": 404.02,
+          "top": 1860,
+          "right": 675.97,
+          "bottom": 1906,
+          "width": 271.95,
+          "height": 46
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "KAZITO MODE",
+        "message": "<div> \"KAZITO MODE\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.111,
+        "lastSeen": 1.111,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.111
+        ]
+      },
+      {
+        "selector": "#s1l1",
+        "dataAttributes": {
+          "data-start": "3.000",
+          "data-duration": "4.000"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 126.61,
+          "y": 1715.05,
+          "width": 840.78,
+          "height": 65
+        },
+        "time": 3.333,
+        "rect": {
+          "left": 126.61,
+          "top": 1715.05,
+          "right": 967.39,
+          "bottom": 1780.05,
+          "width": 840.78,
+          "height": 65
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "KAZITOI CAN FEEL THE ENERGY.",
+        "message": "<div> \"KAZITOI CAN FEEL THE ENERGY.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.333,
+        "lastSeen": 5.556,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          3.333,
+          5.556
+        ]
+      },
+      {
+        "selector": "#s1l2",
+        "dataAttributes": {
+          "data-start": "3.000",
+          "data-duration": "4.000"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 404.02,
+          "y": 1860,
+          "width": 271.95,
+          "height": 46
+        },
+        "time": 3.333,
+        "rect": {
+          "left": 404.02,
+          "top": 1860,
+          "right": 675.97,
+          "bottom": 1906,
+          "width": 271.95,
+          "height": 46
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "KAZITO MODE",
+        "message": "<div> \"KAZITO MODE\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.333,
+        "lastSeen": 5.556,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          3.333,
+          5.556
+        ]
+      },
+      {
+        "selector": "#s2l1",
+        "dataAttributes": {
+          "data-start": "7.000",
+          "data-duration": "4.000"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 299.78,
+          "y": 1715.05,
+          "width": 494.44,
+          "height": 65
+        },
+        "time": 7.778,
+        "rect": {
+          "left": 299.78,
+          "top": 1715.05,
+          "right": 794.22,
+          "bottom": 1780.05,
+          "width": 494.44,
+          "height": 65
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "KAZITOAAAAAAH!",
+        "message": "<div> \"KAZITOAAAAAAH!\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7.778,
+        "lastSeen": 10,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          7.778,
+          10
+        ]
+      },
+      {
+        "selector": "#s2l2",
+        "dataAttributes": {
+          "data-start": "7.000",
+          "data-duration": "4.000"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 404.02,
+          "y": 1860,
+          "width": 271.95,
+          "height": 46
+        },
+        "time": 7.778,
+        "rect": {
+          "left": 404.02,
+          "top": 1860,
+          "right": 675.97,
+          "bottom": 1906,
+          "width": 271.95,
+          "height": 46
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "KAZITO MODE",
+        "message": "<div> \"KAZITO MODE\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7.778,
+        "lastSeen": 10,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          7.778,
+          10
+        ]
+      },
+      {
+        "selector": "#s3l1",
+        "dataAttributes": {
+          "data-start": "11.000",
+          "data-duration": "4.000"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 427.77,
+          "y": 1715.05,
+          "width": 238.45,
+          "height": 65
+        },
+        "time": 12.222,
+        "rect": {
+          "left": 427.77,
+          "top": 1715.05,
+          "right": 666.22,
+          "bottom": 1780.05,
+          "width": 238.45,
+          "height": 65
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "KAZITO...",
+        "message": "<div> \"KAZITO...\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 12.222,
+        "lastSeen": 14.444,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          12.222,
+          14.444
+        ]
+      },
+      {
+        "selector": "#s3l2",
+        "dataAttributes": {
+          "data-start": "11.000",
+          "data-duration": "4.000"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 404.02,
+          "y": 1860,
+          "width": 271.95,
+          "height": 46
+        },
+        "time": 12.222,
+        "rect": {
+          "left": 404.02,
+          "top": 1860,
+          "right": 675.97,
+          "bottom": 1906,
+          "width": 271.95,
+          "height": 46
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "KAZITO MODE",
+        "message": "<div> \"KAZITO MODE\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 12.222,
+        "lastSeen": 14.444,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          12.222,
+          14.444
+        ]
+      },
+      {
+        "selector": "#s4l1",
+        "dataAttributes": {
+          "data-start": "15.000",
+          "data-duration": "5.000"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 86.56,
+          "y": 1587.61,
+          "width": 906.86,
+          "height": 195.48
+        },
+        "time": 16.667,
+        "rect": {
+          "left": 86.56,
+          "top": 1587.61,
+          "right": 993.42,
+          "bottom": 1783.09,
+          "width": 906.86,
+          "height": 195.48
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "KAZITOA DUET PARTNER WHO IS ON KEY... AND UNDER ",
+        "message": "<div> \"KAZITOA DUET PARTNER WHO IS ON KEY... AND UNDER \" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 16.667,
+        "lastSeen": 19.967,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          16.667,
+          18.889,
+          19.967
+        ]
+      },
+      {
+        "selector": "#s4l2",
+        "dataAttributes": {
+          "data-start": "15.000",
+          "data-duration": "5.000"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 404.02,
+          "y": 1860,
+          "width": 271.95,
+          "height": 46
+        },
+        "time": 16.667,
+        "rect": {
+          "left": 404.02,
+          "top": 1860,
+          "right": 675.97,
+          "bottom": 1906,
+          "width": 271.95,
+          "height": 46
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "KAZITO MODE",
+        "message": "<div> \"KAZITO MODE\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 16.667,
+        "lastSeen": 19.967,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          16.667,
+          18.889,
+          19.967
+        ]
+      }
+    ],
+    "duration": 20,
+    "samples": [
+      1.111,
+      3.333,
+      5.556,
+      7.778,
+      10,
+      12.222,
+      14.444,
+      16.667,
+      18.889,
+      19.967
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 10,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.111,
+      5.556,
+      10,
+      14.444,
+      18.889
+    ],
+    "checked": 15,
+    "passed": 15
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 160
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

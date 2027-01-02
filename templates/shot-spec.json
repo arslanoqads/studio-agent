@@ -1,0 +1,18 @@
+{
+  "id": "shot-01",
+  "beat_function": "hook | setup | escalation | reveal | gag | payoff | button",
+  "retention_question": "what makes the viewer stay through this shot?",
+  "start_seconds": 0,
+  "end_seconds": 2,
+  "desire": "what the character wants",
+  "obstacle": "what blocks it",
+  "change": "what changes by the end of the shot",
+  "blocking": {"foreground":"", "midground":"", "background":"", "gaze_direction":"", "screen_direction":""},
+  "camera": {"size":"wide | medium | close | insert", "height":"eye-level", "movement":"locked | push | pull | pan | tilt | cut", "movement_reason":"what changed and why the camera moves", "fixed_anchor":""},
+  "light": {"source":"", "narrative_reveal":""},
+  "visual_prompt": "Concrete subject, action, geometry, state, and style. No vague cinematic adjectives.",
+  "motion_plan": "",
+  "caption_safe_area": "lower-third, faces clear",
+  "dialogue": [],
+  "sound": {"voice":"", "sfx":[], "music":"", "pause_before_payoff_seconds":0}
+}

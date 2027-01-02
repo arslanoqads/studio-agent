@@ -1,0 +1,16 @@
+{
+  "source": "self_fallback_video_audit",
+  "video": "renders/kazito-keer-pressure-cooker-v2.mp4",
+  "observations": [
+    "The visual premise reads immediately and the cooker is legible as the comic partner.",
+    "The first frame begins directly on Kazito but lacks an explicit series/character identity cue.",
+    "The final line lands, but the ending needs a short visual button or loop-back phrase.",
+    "Generated plates are attractive and visually coherent enough for an animatic, but motion is limited to crop/pan.",
+    "Voice, captions, and speaker label are aligned; music remains subordinate."
+  ],
+  "incorporated": [
+    "Added a hook-safe KAZITO KEER opening tag.",
+    "Added an UNDER PRESSURE final button to reinforce the joke and loop the premise."
+  ],
+  "scores_before_revision": {"clarity":8,"comedy":7.5,"watchability":8}
+}

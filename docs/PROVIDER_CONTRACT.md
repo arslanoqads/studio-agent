@@ -37,3 +37,36 @@ or a render that was not inspected end-to-end.
 
 The orchestrator may fix and resubmit once at the animatic stage. A final
 failure goes through the fail registry and is not secretly reprocessed.
+
+## Self-fallback mode
+
+If no external creative/review/render agent is available, the Studio Agent
+executes the provider role itself using local image, audio, browser,
+HyperFrames, and FFmpeg tools. Accounts and API keys are not prerequisites.
+
+Static image scenes are permitted when motion assets are unavailable. They
+must be full-span, deliberately cropped/cut, paced with micro-beats, and the
+delivery must clearly disclose that the scene is a static-plate build.
+
+Narration is mandatory when the script calls for it. The fallback order is:
+
+1. Available voice/audio tool
+2. Local system TTS
+3. Any other installed speech engine
+4. User-supplied recording, only when the first three cannot produce the
+   required language or performance
+
+The final file must never silently substitute silence for required speech.
+
+Self-fallback must label provenance explicitly:
+
+- script scores: `self_fallback_script_audit`
+- video scores: `self_fallback_video_audit`
+- generated assets: `self_fallback_image`, `self_fallback_audio`, or
+  `self_fallback_renderer`
+
+Self-fallback cannot waive any gate or release an uninspected render. It may
+use static plates, but must not describe them as character animation. The
+self-reviewer watches/listens to the actual file and is labeled as such; an
+external reviewer may replace it later. Human taste remains the final release
+decision.
