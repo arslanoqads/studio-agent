@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect_ratio": "9:16"
+  },
+  "delivery": {
+    "container": "mp4",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_lufs": -16
+  },
+  "assets": [],
+  "audio_mix": {
+    "voice_priority": true,
+    "tracks": [
+      {
+        "src": "assets/audio/voice.mp3",
+        "start_seconds": 0.2,
+        "gain_db": -6
+      },
+      {
+        "src": "assets/audio/music.wav",
+        "start_seconds": 0,
+        "gain_db": -26,
+        "loop": true
+      }
+    ]
+  },
+  "intro": {
+    "duration_seconds": 0
+  },
+  "outro": {
+    "style": "sting"
+  },
+  "cover_first_frame": true,
+  "timeline": [
+    {
+      "id": "s1",
+      "start_seconds": 0,
+      "end_seconds": 3,
+      "transition": "cut",
+      "layers": [
+        {
+          "type": "image",
+          "src": "assets/images/plate1.jpg",
+          "zoom": 1.1,
+          "pan_x": 12
+        },
+        {
+          "type": "caption",
+          "speaker": "KAKA",
+          "color": "#7a3b0d",
+          "text": "Lake frozen. Kahwa still hot."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "start_seconds": 3,
+      "end_seconds": 6,
+      "transition": "cut",
+      "layers": [
+        {
+          "type": "image",
+          "src": "assets/images/plate2.jpg",
+          "zoom": 1.1,
+          "pan_x": 12
+        },
+        {
+          "type": "caption",
+          "speaker": "KAKA",
+          "color": "#7a3b0d",
+          "text": "They cleared the main road. Not my lane."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "start_seconds": 6,
+      "end_seconds": 9,
+      "transition": "cut",
+      "layers": [
+        {
+          "type": "image",
+          "src": "assets/images/plate3.jpg",
+          "zoom": 1.1,
+          "pan_x": 12
+        },
+        {
+          "type": "caption",
+          "speaker": "KAKA",
+          "color": "#7a3b0d",
+          "text": "Snow came, and so did the bill!"
+        }
+      ]
+    }
+  ]
+}

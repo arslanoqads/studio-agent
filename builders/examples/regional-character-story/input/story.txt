@@ -1,0 +1,9 @@
+FIXTURE STORY (example only, not a production script)
+
+Snow covers the town and the lake freezes overnight. Kaka, a Kashmiri
+uncle with a kangri under his pheran, steps out, looks at the frozen
+lake, and sips his kahwa.
+
+KAKA: "Lake frozen. Kahwa still hot."
+KAKA: "They cleared the main road. Not my lane."
+KAKA: "Snow came, and so did the bill!"

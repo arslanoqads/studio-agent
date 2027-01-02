@@ -1,0 +1,10 @@
+{
+  "title": "Frozen Lake, Hot Kahwa",
+  "fixture": true,
+  "note": "Validate-only example fixture. Placeholder assets; no media built.",
+  "pack": "regional",
+  "source_story": "input/story.txt",
+  "signature": "Kaka",
+  "caption_language": "english",
+  "irony_one_sentence": "The lake froze solid, but Kaka's kahwa never went cold."
+}

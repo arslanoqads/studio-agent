@@ -115,6 +115,7 @@ handoff and definition of a real rendered deliverable.
 - `registry/` — fail log + score log (start empty, yours fills in)
 - `skill/SKILL.md` — agent skill definition for AI assistants
 - `projects/` — sub-project workflows (long-video explainer, talking-head reel)
+- `builders/` — gate-enforced master/reel/long-video renderers (character packs x static/clips modes) + validate-only example fixture; see `builders/README.md`
 
 ## License
 

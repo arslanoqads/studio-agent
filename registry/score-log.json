@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "title": "Frozen Lake, Hot Kahwa",
+    "hash": "ac55786b63bdc71a46fa0855cec9fb75207764b209dd967b003d6645128bb550",
+    "stage": "final",
+    "scores": {
+      "clarity": 8,
+      "comedy": 7,
+      "watchability": 7.5
+    },
+    "date": "2027-01-02",
+    "builder": "master_builder",
+    "override": null
+  }
+]
